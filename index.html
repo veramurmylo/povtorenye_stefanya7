@@ -1,0 +1,1470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Winter Grammar A1 — am/is/are · W-questions · much/many · some/any · a/an</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1B33'/%3E%3Cpath d='M32 12v40M15 22l34 20M49 22L15 42' stroke='%237FC8E8' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23F2B544'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@400;600;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+--night:#0B1730;--night2:#132548;--night3:#1C3160;--deep:#070F22;
+--ice:#7FC8E8;--iceD:#22688A;--iceT:#EAF6FC;
+--gold:#F2B544;--goldD:#8A5F14;--goldT:#FDF4E2;
+--holly:#E0526B;--hollyD:#A8324A;--hollyT:#FDECEF;
+--pine:#3FA98A;--pineD:#1B6B52;--pineT:#E8F7F1;
+--plum:#B08CE8;--plumD:#6F4FB0;--plumT:#F3EEFC;
+--snow:#F4F8FF;--cream:#FFFDF7;--ink:#14203C;--ink2:#4C5C7E;--ink3:#7E8CA8;--line:#E3EAF5;
+--fest:'Mountains of Christmas','Playfair Display',Georgia,serif;
+--disp:'Playfair Display',Georgia,serif;
+--body:'Nunito',system-ui,'Segoe UI',sans-serif;
+--hand:'Caveat','Segoe Script',cursive;
+--nav:78px;--sh:0 20px 44px -28px rgba(3,10,26,.7),0 2px 6px rgba(3,10,26,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;padding-top:var(--nav);background:var(--night);color:var(--snow);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+*{scrollbar-width:thin;scrollbar-color:#2C7EA0 #0B1730}
+::-webkit-scrollbar{width:12px;height:10px}
+::-webkit-scrollbar-track{background:#0B1730}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#7FC8E8,#B08CE8);border:3px solid #0B1730;border-radius:20px}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#F2B544,#E0526B)}
+.card ::-webkit-scrollbar-track,.dr-b ::-webkit-scrollbar-track{background:#EEF3FB}
+.card ::-webkit-scrollbar-thumb,.dr-b ::-webkit-scrollbar-thumb{border-color:#EEF3FB;background:linear-gradient(180deg,#2C7EA0,#6F4FB0)}
+.sky{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 80% at 50% -10%,#1C3160,#0B1730 45%,#070F22)}
+.sky i{position:absolute;display:block;border-radius:50%;filter:blur(80px);opacity:.4;mix-blend-mode:screen}
+.sky i:nth-child(1){width:70vw;height:36vw;background:linear-gradient(90deg,#35D0BA,#7FC8E8);top:-14vw;left:-10vw;animation:d1 26s ease-in-out infinite}
+.sky i:nth-child(2){width:54vw;height:28vw;background:linear-gradient(90deg,#B08CE8,#E0526B);top:10vh;right:-16vw;animation:d2 32s ease-in-out infinite}
+.sky i:nth-child(3){width:58vw;height:24vw;background:linear-gradient(90deg,#2E9B78,#F2B544);bottom:-8vw;left:16vw;opacity:.26;animation:d1 38s ease-in-out infinite reverse}
+@keyframes d1{50%{transform:translate(8vw,5vh) scale(1.1)}}
+@keyframes d2{50%{transform:translate(-7vw,-5vh) scale(1.08)}}
+#snow{position:fixed;inset:0;z-index:1;pointer-events:none}
+.grain{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.04;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.nav{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(9,18,38,.92);backdrop-filter:blur(14px);border-bottom:1px solid #22375F}
+.nav-in{max-width:1240px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--snow);flex:0 0 auto}
+.brand svg{width:38px;height:38px;transition:.5s cubic-bezier(.3,1.4,.4,1)}
+.brand:hover svg{transform:rotate(60deg) scale(1.08)}
+.brand b{font-family:var(--fest);font-size:19px;line-height:1;display:block;color:var(--gold)}
+.brand em{font-style:normal;font-size:9.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--ice)}
+.links{display:flex;gap:4px;flex:1;overflow-x:auto;padding:4px 0}
+.links a{flex:0 0 auto;font-size:12.5px;font-weight:800;text-decoration:none;color:#A9BADC;padding:7px 12px;border-radius:20px;border:1px solid transparent;transition:.2s;white-space:nowrap}
+.links a:hover{background:#16294C;color:#fff;border-color:#2B4272}
+.links a.on{background:linear-gradient(120deg,#1E3A66,#2C7EA0);color:#fff;border-color:#4E86B8}
+.nr{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.ib{width:38px;height:38px;border-radius:12px;border:1px solid #2B4272;background:#132548;color:var(--ice);cursor:pointer;display:grid;place-items:center;font-size:15px;transition:.2s}
+.ib:hover{background:#1C3160;transform:translateY(-2px);color:#fff}
+.ib.off{color:#6B7C9E;background:#0F1D38}
+.ib .bars{display:flex;align-items:flex-end;gap:2.5px;height:14px}
+.ib .bars i{width:3px;background:currentColor;border-radius:3px;animation:eq 1s ease-in-out infinite}
+.ib .bars i:nth-child(1){height:7px}.ib .bars i:nth-child(2){height:14px;animation-delay:.18s}.ib .bars i:nth-child(3){height:10px;animation-delay:.36s}
+.ib.off .bars i{animation:none;height:3px}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.cheat{display:flex;align-items:center;gap:6px;border:1px solid #6B5A2E;background:#2A2313;color:var(--gold);font-family:var(--body);font-weight:800;font-size:12px;padding:9px 12px;border-radius:12px;cursor:pointer;transition:.2s}
+.cheat:hover{background:#3A301A;transform:translateY(-2px)}
+.ring{display:flex;align-items:center;gap:8px;background:#132548;border:1px solid #2B4272;border-radius:22px;padding:4px 12px 4px 5px}
+.ring circle{fill:none;stroke-width:4.5;stroke-linecap:round}
+.ring .bg{stroke:#22375F}.ring .fg{stroke:var(--gold);transition:stroke-dashoffset .8s cubic-bezier(.3,1,.3,1),stroke .4s}
+.ring b{font-family:var(--disp);font-size:13px;color:#fff;line-height:1;display:block}
+.ring em{font-style:normal;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8FA3C6}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px;position:relative;z-index:3}
+section{scroll-margin-top:calc(var(--nav) + 14px);position:relative;z-index:3}
+.sec{padding:64px 0}
+.sh{display:flex;gap:18px;align-items:flex-start;margin-bottom:22px}
+.ball{width:70px;height:82px;flex:0 0 auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45));animation:swing 5s ease-in-out infinite;transform-origin:50% 0}
+@keyframes swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.lab{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px;border-radius:20px;margin-bottom:9px}
+h2{font-family:var(--disp);font-weight:900;font-size:clamp(25px,4.2vw,40px);line-height:1.08;margin:0 0 6px;color:#fff;letter-spacing:-.02em}
+h2 em{font-style:italic;color:var(--gold)}
+.sub{margin:0;color:#C3D2EC;font-weight:600;max-width:70ch}
+.ru{margin:6px 0 0;font-size:13.5px;color:#93A6C8;font-weight:600}
+.bar{height:7px;background:#16294C;border:1px solid #2B4272;border-radius:20px;overflow:hidden;margin-top:11px;max-width:320px}
+.bar i{display:block;height:100%;width:0;transition:width .7s cubic-bezier(.3,1,.3,1)}
+.card{background:var(--cream);color:var(--ink);border:1px solid #D9E2F0;border-radius:22px;padding:22px;box-shadow:var(--sh);position:relative;animation:up .6s both}
+.card+.card{margin-top:18px}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.card.dk{background:linear-gradient(160deg,#132548,#0D1B36);color:var(--snow);border-color:#2B4272}
+.ch{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin-bottom:8px}
+.ct{font-family:var(--disp);font-weight:700;font-size:19px;margin:0}
+.dk .ct{color:#fff}
+.ct .n{font-family:var(--fest);color:var(--goldD);margin-right:7px}
+.dk .ct .n{color:var(--gold)}
+.task{margin:0 0 14px;color:var(--ink2);font-weight:700;font-size:14.5px}
+.task .ru{color:var(--ink3);display:block;margin-top:2px}
+.pill{margin-left:auto;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:20px;background:#EEF3FB;color:var(--ink3);white-space:nowrap}
+.pill.w{background:var(--goldT);color:var(--goldD)}.pill.d{background:var(--pineT);color:var(--pineD)}
+.btn{font-family:var(--body);font-weight:800;font-size:13.5px;border:1px solid #D9E2F0;background:#fff;color:var(--ink);border-radius:22px;padding:10px 18px;cursor:pointer;transition:.2s;box-shadow:0 8px 16px -12px rgba(3,10,26,.7);text-decoration:none;display:inline-block}
+.btn:hover{transform:translateY(-3px)}
+.btn.gold{background:linear-gradient(120deg,#F2B544,#FFD98A);border-color:#E0A93C;color:#4A3208}
+.btn.ice{background:linear-gradient(120deg,#7FC8E8,#B6E4F6);border-color:#63B4D8;color:#0E3D53}
+.btn.holly{background:linear-gradient(120deg,#E0526B,#F58C9E);border-color:#C74458;color:#fff}
+.btn.pine{background:linear-gradient(120deg,#3FA98A,#7FD8BB);border-color:#268466;color:#08301F}
+.btn.plum{background:linear-gradient(120deg,#B08CE8,#D3BEF5);border-color:#9673D6;color:#2E1A55}
+.btn.ghost{background:transparent;border-style:dashed;box-shadow:none;color:var(--ink2)}
+.btn.sm{padding:8px 14px;font-size:12.5px}
+.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.hero{position:relative;padding:38px 0 20px;overflow:hidden}
+.hero-in{max-width:1120px;margin:0 auto;padding:0 18px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;position:relative;z-index:3}
+.gar{height:52px;position:relative}
+.gar svg{position:absolute;inset:0;width:100%;height:52px}
+.bulb{cursor:pointer;animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.5}50%{opacity:1}}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#132548;border:1px solid #2B4272;border-radius:22px;padding:6px 14px;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--ice)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--holly);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.8);opacity:.35}}
+h1{font-family:var(--fest);font-size:clamp(40px,7.2vw,78px);line-height:1;margin:14px 0 0;color:#fff;text-shadow:0 0 36px rgba(127,200,232,.3)}
+h1 span{display:block;background:linear-gradient(100deg,#F2B544,#FF8A5B 40%,#E0526B 70%,#B08CE8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:14px 0 0;font-size:16.5px;color:#C9D8F2;font-weight:600;max-width:52ch}
+.hru{margin:6px 0 0;font-family:var(--hand);font-size:21px;color:var(--gold)}
+.stats{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}
+.st{background:#132548;border:1px solid #2B4272;border-radius:15px;padding:8px 15px}
+.st b{display:block;font-family:var(--disp);font-weight:900;font-size:22px;color:#fff;line-height:1.1}
+.st em{font-style:normal;font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8FA3C6}
+.orns{display:flex;gap:8px;flex-wrap:wrap}
+.orn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;background:#0F1D38;border:1px solid #2B4272;border-radius:20px;padding:6px 13px 6px 7px;color:#D6E3F8;font-weight:800;font-size:12.5px;transition:.2s}
+.orn:hover{transform:translateY(-3px) rotate(-1.5deg);border-color:#4E86B8;background:#16294C}
+.orn b{width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-family:var(--disp);font-size:12px;color:#08111F}
+.tree svg{width:100%;height:auto;display:block;filter:drop-shadow(0 26px 34px rgba(0,0,0,.5))}
+.tl{animation:glow 2s ease-in-out infinite}
+.star{transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.16) rotate(18deg)}}
+.ribbon{background:var(--gold);border-top:1px solid #E0A93C;border-bottom:1px solid #E0A93C;overflow:hidden;transform:rotate(-.7deg) scale(1.04);position:relative;z-index:3;margin-top:12px}
+.rt{display:flex;width:max-content;animation:marq 34s linear infinite}
+.ribbon:hover .rt{animation-play-state:paused}
+.rt span{font-family:var(--disp);font-style:italic;font-weight:700;font-size:16px;color:#5A3F0C;padding:10px 0;white-space:nowrap}
+.rt span i{font-style:normal;color:#A8324A;padding:0 15px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.stage{background:linear-gradient(170deg,#16294C,#0A1730);border:1px solid #2B4272;border-radius:20px;padding:13px;overflow:hidden}
+.stage svg.sc{width:100%;height:auto;display:block;border-radius:14px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.sb{font-family:var(--body);font-weight:800;font-size:12.5px;border:1px solid #33507F;background:#132548;color:#C3D2EC;border-radius:20px;padding:8px 15px;cursor:pointer;transition:.2s}
+.sb:hover{transform:translateY(-3px);background:#1C3160;color:#fff}
+.sb.on{background:linear-gradient(120deg,#7FC8E8,#B6E4F6);color:#0E3D53;border-color:transparent}
+.sb.on.g{background:linear-gradient(120deg,#F2B544,#FFD98A);color:#4A3208}
+.sb.on.r{background:linear-gradient(120deg,#E0526B,#F58C9E);color:#fff}
+.sb.on.p{background:linear-gradient(120deg,#3FA98A,#7FD8BB);color:#08301F}
+.cap{margin-top:11px;background:#0F1D38;border:1px solid #2B4272;border-radius:16px;padding:13px 16px;min-height:70px}
+.cap .l{font-family:var(--disp);font-weight:700;font-size:clamp(16px,2.4vw,22px);line-height:1.35;color:#fff}
+.cap .l b{color:var(--gold);background:rgba(242,181,68,.16);border-radius:6px;padding:0 5px}
+.cap .l i{font-style:normal;color:var(--ice)}
+.cap .g{font-size:13px;color:#93A6C8;font-weight:600;margin-top:3px}
+.cap .h{font-family:var(--hand);font-size:18px;color:#F2A0C0;display:block;margin-top:4px}
+.say{border:1px solid #2B6B55;background:#12321F;color:#7FD8BB;border-radius:14px;padding:7px 12px;font-family:var(--body);font-weight:800;font-size:12px;cursor:pointer;transition:.2s}
+.say:hover{background:#1A4A2E;transform:translateY(-2px)}
+.tbl{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.tc{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.tc h5{margin:0;padding:8px 13px;font-size:10.5px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.tc.a h5{background:var(--pineT);color:var(--pineD)}.tc.b h5{background:var(--hollyT);color:var(--hollyD)}.tc.c h5{background:var(--iceT);color:var(--iceD)}
+.tr{display:flex;justify-content:space-between;gap:9px;padding:7px 13px;border-top:1px solid #EFF3FA;font-size:14px;font-weight:700;cursor:pointer;transition:.15s}
+.tr:hover{background:var(--goldT)}
+.tr span{color:var(--hollyD)}.tr em{font-style:normal;color:var(--ink3);font-size:12.5px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.ac{font-size:12.5px;font-weight:800;border:1px solid var(--line);background:#fff;border-radius:16px;padding:6px 12px;cursor:pointer;transition:.2s;color:var(--ink2)}
+.ac:hover{background:var(--iceT);color:var(--iceD);transform:translateY(-2px)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rules.r3{grid-template-columns:repeat(3,1fr)}
+.rl{border-radius:18px;padding:15px 17px;border:1px solid var(--line);background:#fff;transition:.25s}
+.rl:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.rl h4{font-family:var(--disp);font-weight:700;font-size:18px;margin:0 0 3px}
+.rl .s2{font-size:11px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;margin-bottom:9px}
+.rl ul{margin:0;padding-left:17px;font-size:14px;font-weight:600;color:var(--ink2)}
+.rl li{margin-bottom:4px}.rl li b{color:var(--ink)}
+.rl .h{font-family:var(--hand);font-size:17px;color:var(--ink3);margin-top:8px}
+.rl.ice{background:var(--iceT);border-color:#CBE6F3}.rl.ice h4,.rl.ice .s2{color:var(--iceD)}
+.rl.gold{background:var(--goldT);border-color:#F0DFB8}.rl.gold h4,.rl.gold .s2{color:var(--goldD)}
+.rl.holly{background:var(--hollyT);border-color:#F5D2D8}.rl.holly h4,.rl.holly .s2{color:var(--hollyD)}
+.rl.pine{background:var(--pineT);border-color:#CBE9DC}.rl.pine h4,.rl.pine .s2{color:var(--pineD)}
+.rl.plum{background:var(--plumT);border-color:#DFD2F3}.rl.plum h4,.rl.plum .s2{color:var(--plumD)}
+.note{margin-top:14px;background:var(--goldT);border:1px dashed #E8CE96;border-radius:16px;padding:12px 16px;font-size:13.5px;font-weight:700;color:var(--ink2)}
+.note b{color:var(--goldD)}
+.fm{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:4px 0 11px}
+.fp{font-family:var(--disp);font-weight:700;font-size:clamp(14px,2.1vw,19px);border:1.5px dashed #C6D6EC;background:#fff;color:var(--iceD);border-radius:13px;padding:7px 14px;cursor:pointer;transition:.2s}
+.fp:hover{transform:translateY(-3px);background:var(--iceT)}
+.fp.on{background:linear-gradient(120deg,#7FC8E8,#B6E4F6);border-style:solid;color:#0E3D53}
+.plus{font-family:var(--hand);font-size:22px;color:var(--ink3)}
+.tip{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:11px 15px;font-size:13.5px;font-weight:600;color:var(--ink2);min-height:46px}
+.tip b{color:var(--iceD)}
+.mach{background:linear-gradient(150deg,#132548,#0D1B36);border:1px solid #2B4272;border-radius:20px;overflow:hidden}
+.mh{background:linear-gradient(120deg,#F2B544,#FFD98A);padding:10px 16px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.mh b{font-family:var(--disp);font-size:16px;color:#4A3208}
+.mb{display:grid;grid-template-columns:300px 1fr}
+.mc{padding:15px;border-right:1px solid #2B4272;display:grid;gap:11px;align-content:start;background:#0F1D38}
+.mc label{display:block;font-size:9.5px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;color:#8FA3C6;margin-bottom:4px}
+select{font-family:var(--body);font-weight:800;font-size:14px;width:100%;border:1px solid #33507F;border-radius:11px;padding:8px 10px;background:#132548;color:#fff;cursor:pointer;outline:none}
+select:focus{border-color:var(--ice)}
+.seg{display:flex;border:1px solid #33507F;border-radius:11px;overflow:hidden}
+.seg button{flex:1;border:0;border-right:1px solid #33507F;background:#132548;color:#C3D2EC;font-family:var(--body);font-weight:800;font-size:13px;padding:8px 4px;cursor:pointer;transition:.16s}
+.seg button:last-child{border-right:0}
+.seg button:hover{background:#1C3160;color:#fff}
+.seg button.on{background:linear-gradient(120deg,#7FC8E8,#B6E4F6);color:#0E3D53}
+.mo{padding:20px;display:flex;flex-direction:column;gap:11px;justify-content:center;background:repeating-linear-gradient(135deg,#0D1B36,#0D1B36 15px,#101F3D 15px,#101F3D 30px)}
+.ph{font-family:var(--disp);font-weight:700;font-size:clamp(19px,2.9vw,29px);line-height:1.3;color:#fff}
+.ph .c{color:var(--ice)}.ph .m{color:var(--gold)}.ph .l{color:#F2A0C0}
+.pg{font-size:13.5px;font-weight:700;color:#93A6C8}
+.sa{display:flex;gap:8px;flex-wrap:wrap}
+.sa div{background:#132548;border:1px solid #2B4272;border-radius:13px;padding:7px 13px;font-weight:800;font-size:13.5px;color:#D6E3F8}
+.sa div.y{border-color:#2B6B55;color:#7FD8BB}.sa div.n{border-color:#7A3346;color:#F58C9E}
+.ex{background:var(--cream);color:var(--ink);border:1px solid #D9E2F0;border-radius:22px;padding:22px;box-shadow:var(--sh);margin-top:18px;animation:up .6s both}
+.qs{display:grid;gap:9px}
+.q{background:#fff;border:1px solid var(--line);border-radius:15px;padding:11px 14px;transition:.25s}
+.q.ok{background:var(--pineT);border-color:#BFDCCF}
+.q.bad{background:var(--hollyT);border-color:#F0C4CD}
+.q.rev{background:var(--goldT);border-color:#EBD5A4}
+.q.example{background:var(--iceT);border-color:#CBE6F3}
+.s{margin:0;font-size:15.5px;font-weight:600;line-height:2.25}
+.s i.n{font-style:normal;font-family:var(--disp);font-weight:700;color:var(--ink3);margin-right:7px}
+.s .ico{font-style:normal;margin-right:6px}
+.s mark{background:linear-gradient(transparent 56%,rgba(242,181,68,.8) 56%);color:inherit;padding:0 2px;font-weight:800}
+.s .vb{font-size:12.5px;font-weight:800;color:var(--plumD);background:var(--plumT);border:1px dashed #DFD2F3;border-radius:9px;padding:1px 8px;margin:0 3px;white-space:nowrap}
+.s .hintw{font-size:12.5px;font-weight:800;color:var(--iceD);background:var(--iceT);border:1px solid #CBE6F3;border-radius:9px;padding:1px 8px;margin-right:5px}
+.etag{font-size:10px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;background:#fff;color:var(--iceD);border:1px solid #CBE6F3;border-radius:9px;padding:1px 7px;margin-left:5px}
+.pk{display:inline-flex;vertical-align:middle;border:1.5px solid #C6D6EC;border-radius:12px;overflow:hidden;background:#fff;margin:0 4px}
+.pk button{border:0;background:#fff;font-family:var(--body);font-weight:800;font-size:13.5px;padding:4px 13px;cursor:pointer;transition:.15s;color:var(--ink3)}
+.pk button+button{border-left:1.5px solid #C6D6EC}
+.pk button:hover{background:var(--iceT);color:var(--iceD)}
+.pk button.on{background:linear-gradient(120deg,#7FC8E8,#B6E4F6);color:#0E3D53}
+.pk button:disabled{cursor:default}
+.pk.ok{border-color:#9BD6BF}.pk.ok button.on{background:linear-gradient(120deg,#3FA98A,#7FD8BB);color:#08301F}
+.pk.bad{border-color:#EFA9B6}.pk.bad button.on{background:linear-gradient(120deg,#E0526B,#F58C9E);color:#fff}
+input.gp,select.gp{font-family:var(--body);font-weight:800;font-size:15px;color:var(--ink);background:#F7FAFE;border:1.5px solid #C6D6EC;border-radius:11px;padding:4px 10px;outline:none;transition:.16s;display:inline-block;vertical-align:middle;margin:0 3px;max-width:100%}
+select.gp{width:auto;min-width:140px;font-size:14px}
+input.gp:focus,select.gp:focus{background:#fff;border-color:var(--ice);box-shadow:0 0 0 3px rgba(127,200,232,.3)}
+input.gp.ok,select.gp.ok{background:var(--pineT);border-color:#9BD6BF;color:var(--pineD)}
+input.gp.bad,select.gp.bad{background:var(--hollyT);border-color:#EFA9B6;color:var(--hollyD);animation:shake .32s}
+input.gp.rev,select.gp.rev{background:var(--goldT);border-color:#E8CE96;color:var(--goldD)}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.fix{display:none}
+.q[data-v="change"] .fix{display:inline}
+.fb{font-size:12.5px;font-weight:700;color:var(--ink3);margin-top:3px;min-height:16px}
+.fb.ok{color:var(--pineD)}.fb.bad{color:var(--hollyD)}.fb.rev{color:var(--goldD)}
+.bank{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 13px;padding:10px 12px;background:var(--goldT);border:1px dashed #E8CE96;border-radius:14px;align-items:center}
+.bank b{font-size:10px;font-weight:900;letter-spacing:.11em;text-transform:uppercase;color:var(--goldD);margin-right:3px}
+.bank span{font-size:13px;font-weight:800;background:#fff;border:1px solid #E8CE96;border-radius:11px;padding:3px 10px;color:var(--ink2)}
+.ef{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:13px;border-top:1px dashed var(--line)}
+.score{font-family:var(--disp);font-weight:700;font-size:14.5px;color:var(--ink2)}
+.fin{background:linear-gradient(150deg,#1C3160,#0D1B36);border:2px solid #3C5488;border-radius:24px;padding:26px;text-align:center;margin-top:26px}
+.fin.done{border-color:var(--gold);box-shadow:0 0 56px -18px rgba(242,181,68,.7)}
+.fin h3{font-family:var(--fest);font-size:clamp(24px,4.4vw,40px);margin:0 0 6px;color:#fff}
+.fin p{margin:0 auto 15px;color:#C3D2EC;font-weight:600;max-width:56ch}
+.bb{height:13px;background:#0F1D38;border:1px solid #2B4272;border-radius:20px;overflow:hidden;max-width:500px;margin:0 auto 15px}
+.bb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7FC8E8,#3FA98A,#F2B544,#E0526B);transition:width .8s cubic-bezier(.3,1,.3,1)}
+footer{background:#070F22;border-top:1px solid #1C3160;padding:36px 0 30px;position:relative;z-index:3;margin-top:24px}
+.fi{max-width:1120px;margin:0 auto;padding:0 18px;display:flex;gap:26px;flex-wrap:wrap;justify-content:space-between}
+footer h5{font-family:var(--disp);font-weight:700;color:#fff;font-size:16px;margin:0 0 7px}
+footer p{margin:0;font-size:13px;color:#8FA3C6;font-weight:600;max-width:46ch}
+footer .h{font-family:var(--hand);font-size:20px;color:var(--gold);margin-top:9px}
+.scrim{position:fixed;inset:0;background:rgba(4,10,24,.6);backdrop-filter:blur(4px);z-index:95;opacity:0;pointer-events:none;transition:.3s}
+.scrim.show{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(400px,94vw);background:var(--cream);color:var(--ink);z-index:100;border-left:1px solid #D9E2F0;transform:translateX(102%);transition:transform .4s cubic-bezier(.3,1,.3,1);display:flex;flex-direction:column}
+.dr.show{transform:none}
+.dr-h{padding:18px 20px 13px;border-bottom:1px solid var(--line);background:#fff;position:relative}
+.dr-h h3{font-family:var(--disp);font-weight:700;font-size:20px;margin:0 0 3px}
+.dr-h p{margin:0 0 10px;font-size:12.5px;color:var(--ink3);font-weight:700}
+.dr-h input{width:100%;font-family:var(--body);font-weight:700;font-size:14px;border:1.5px solid #C6D6EC;border-radius:11px;padding:8px 11px;outline:none;background:#F7FAFE;color:var(--ink)}
+.dr-x{position:absolute;top:15px;right:16px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink2)}
+.dr-x:hover{background:var(--hollyT);transform:rotate(90deg)}
+.dr-b{overflow-y:auto;padding:14px 17px 26px;flex:1}
+.cs{margin-bottom:16px}
+.cs h4{font-family:var(--disp);font-weight:700;font-size:15px;margin:0 0 7px;display:flex;align-items:center;gap:7px}
+.cs h4 b{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#08111F}
+.cs .ln{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1px solid var(--line);border-radius:11px;padding:7px 11px;margin-bottom:5px;font-size:13px;font-weight:700}
+.cs .ln span{color:var(--ink3);text-align:right}
+.toasts{position:fixed;right:16px;bottom:16px;z-index:110;display:grid;gap:8px;justify-items:end;pointer-events:none}
+.toast{background:#132548;color:#fff;border:1px solid #2B4272;border-left:5px solid var(--ice);border-radius:14px;padding:11px 15px;font-size:13px;font-weight:800;box-shadow:var(--sh);max-width:320px;animation:tin .3s cubic-bezier(.3,1.3,.4,1)}
+.toast.ok{border-left-color:var(--pine)}.toast.bad{border-left-color:var(--holly)}.toast.warn{border-left-color:var(--gold)}
+.toast.out{opacity:0;transform:translateX(28px);transition:.3s}
+@keyframes tin{from{opacity:0;transform:translateX(34px)}}
+.modal{position:fixed;inset:0;z-index:120;background:rgba(4,10,24,.66);display:none;place-items:center;padding:20px}
+.modal.show{display:grid}
+.mx{background:var(--cream);color:var(--ink);border-radius:22px;padding:26px;max-width:410px;box-shadow:var(--sh)}
+.mx h4{font-family:var(--disp);font-weight:700;font-size:21px;margin:0 0 8px}
+.mx p{margin:0 0 17px;font-weight:600;color:var(--ink2);font-size:14px}
+.flakes{position:fixed;inset:0;z-index:105;pointer-events:none;overflow:hidden}
+.fl{position:absolute;font-size:15px;animation:fall 1.5s cubic-bezier(.25,.6,.4,1) forwards}
+@keyframes fall{to{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+@media(max-width:1000px){
+.hero-in{grid-template-columns:1fr;gap:22px}.tree{max-width:400px;margin:0 auto}
+.rules,.rules.r3{grid-template-columns:1fr}.mb{grid-template-columns:1fr}
+.mc{border-right:0;border-bottom:1px solid #2B4272;grid-template-columns:1fr 1fr;display:grid}
+}
+@media(max-width:820px){
+.nav-in{flex-wrap:wrap;gap:9px;padding:9px 14px}.links{order:3;flex:1 0 100%;width:100%}.brand em{display:none}
+.tbl{grid-template-columns:1fr}.sec{padding:48px 0}.ball{width:56px;height:66px}
+}
+@media(max-width:560px){
+.wrap{padding:0 14px}.card,.ex{padding:16px;border-radius:18px}.sh{gap:11px}
+.s{line-height:2}input.gp{width:100%;margin:4px 0}select.gp{width:100%;margin:4px 0}
+.ring em{display:none}.cheat span{display:none}.mc{grid-template-columns:1fr}
+.toasts{left:12px;right:12px;justify-items:stretch}.toast{max-width:none}.st{padding:7px 12px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.05s!important}html{scroll-behavior:auto}}
+@media print{.nav,.sky,#snow,.grain,.toasts,.flakes,.scrim,.dr,.modal,.ctl,.chips,.ef,.gar,.tree,.ribbon,.btn{display:none!important}
+body{padding-top:0;background:#fff;color:#000}.card,.ex,.stage,.cap,.mach{background:#fff!important;color:#000!important;box-shadow:none;border-color:#ccc;break-inside:avoid}
+h1,h2,.ct,.ph,.cap .l{color:#000!important}}
+</style>
+</head>
+<body>
+<div class="sky"><i></i><i></i><i></i></div>
+<canvas id="snow"></canvas>
+<div class="grain"></div>
+
+<nav class="nav" id="nav"><div class="nav-in">
+<a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#132548"/><g stroke="#7FC8E8" stroke-width="4.5" stroke-linecap="round"><path d="M32 12v40M15 22l34 20M49 22L15 42"/></g><circle cx="32" cy="32" r="5.5" fill="#F2B544"/></svg><span><b>Winter Grammar</b><em>A1 · English</em></span></a>
+<div class="links" id="links">
+<a href="#top" data-s="top">Home</a><a href="#s1" data-s="s1">1 · am/is/are</a><a href="#s2" data-s="s2">2 · W-questions</a><a href="#s3" data-s="s3">3 · much/many</a><a href="#s4" data-s="s4">4 · some/any</a><a href="#s5" data-s="s5">5 · a/an</a>
+</div>
+<div class="nr">
+<button class="cheat" id="cheatBtn" type="button">📖 <span>Rules</span></button>
+<button class="ib" id="snowBtn" type="button" title="Snow on/off">❄</button>
+<div class="ring"><svg width="30" height="30" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="15"/><circle class="fg" id="ringFg" cx="18" cy="18" r="15" stroke-dasharray="94.2" stroke-dashoffset="94.2" transform="rotate(-90 18 18)"/></svg><span><b id="ringTxt">0/5</b><em>lessons</em></span></div>
+<button class="ib" id="sndBtn" type="button" title="Sound on/off"><span class="bars"><i></i><i></i><i></i></span></button>
+</div>
+</div></nav>
+
+<header class="hero" id="top"><div class="hero-in">
+<div>
+<div class="gar"><svg viewBox="0 0 600 52" preserveAspectRatio="none" id="garland" aria-hidden="true"></svg></div>
+<div class="tag"><i></i>A1 · 5 lessons · explanation → practice</div>
+<h1>Winter<span>Grammar</span></h1>
+<p class="lead">Five cosy lessons with little cartoons: <b>am/is/are</b> and <b>was/were</b>, <b>W-questions</b>, <b>much/many</b>, <b>some/any</b> and <b>a/an</b>. Every explanation is followed by its own exercises.</p>
+<p class="hru">объяснение → сразу практика ❄ просто, для уровня A1</p>
+<div class="stats"><div class="st"><b>5</b><em>lessons</em></div><div class="st"><b id="statEx">21</b><em>exercises</em></div><div class="st"><b id="statQ">150</b><em>tasks</em></div><div class="st"><b>5</b><em>cartoons</em></div></div>
+<div class="orns">
+<a class="orn" href="#s1"><b style="background:#7FC8E8">1</b>am/is/are</a><a class="orn" href="#s2"><b style="background:#F2B544">2</b>W-questions</a><a class="orn" href="#s3"><b style="background:#E0526B">3</b>much/many</a><a class="orn" href="#s4"><b style="background:#3FA98A">4</b>some/any</a><a class="orn" href="#s5"><b style="background:#B08CE8">5</b>a/an</a>
+</div>
+<div class="row" style="margin-top:16px"><a class="btn gold" href="#s1">Start lesson 1 →</a><button class="btn ice" type="button" id="heroCheat">📖 All rules</button></div>
+</div>
+<div class="tree"><svg viewBox="0 0 400 400" role="img" aria-label="Christmas tree with presents">
+<circle cx="320" cy="66" r="60" fill="#F2B544" opacity=".14"/><circle cx="320" cy="66" r="24" fill="#FFF6DC"/>
+<ellipse cx="200" cy="374" rx="160" ry="18" fill="#F4F8FF" opacity=".13"/>
+<path d="M200 26l22 42-22-8-22 8z" fill="#F2B544" class="star"/>
+<path d="M200 58l66 92h-38l56 80h-42l62 88H96l62-88h-42l56-80h-38z" fill="#2E9B78" stroke="#0E4436" stroke-width="3" stroke-linejoin="round"/>
+<rect x="184" y="318" width="32" height="32" rx="5" fill="#7A4A2A"/>
+<g id="treeLights"></g>
+<rect x="66" y="316" width="68" height="54" rx="7" fill="#E0526B" stroke="#A8324A" stroke-width="3"/><rect x="92" y="316" width="15" height="54" fill="#F2B544"/><rect x="66" y="336" width="68" height="13" fill="#F2B544"/>
+<rect x="272" y="330" width="58" height="40" rx="7" fill="#7FC8E8" stroke="#22688A" stroke-width="3"/><rect x="294" y="330" width="13" height="40" fill="#FFFDF7"/><rect x="272" y="344" width="58" height="11" fill="#FFFDF7"/>
+<rect x="142" y="340" width="44" height="30" rx="6" fill="#B08CE8" stroke="#6F4FB0" stroke-width="3"/><rect x="158" y="340" width="11" height="30" fill="#F2B544"/>
+</svg></div>
+</div></header>
+<div class="ribbon" aria-hidden="true"><div class="rt" id="rib"></div></div>
+
+<!-- ═════════ 1 ═════════ -->
+<section class="sec" id="s1"><div class="wrap">
+<div class="sh">
+<svg class="ball" viewBox="0 0 70 82" aria-hidden="true"><rect x="28" y="0" width="14" height="11" rx="3" fill="#F2B544"/><path d="M35 11v6" stroke="#F2B544" stroke-width="3"/><circle cx="35" cy="48" r="30" fill="#7FC8E8"/><circle cx="25" cy="37" r="8" fill="#fff" opacity=".45"/><path d="M5 48h60" stroke="#22688A" stroke-width="4"/><text x="35" y="58" text-anchor="middle" font-family="Playfair Display,serif" font-weight="900" font-size="26" fill="#0B1730">1</text></svg>
+<div><span class="lab" style="background:#123049;color:#7FC8E8">Lesson 1 · быть сейчас и раньше</span>
+<h2>am / is / are <em>→</em> was / were</h2>
+<p class="sub"><b>am / is / are</b> = now (today). <b>was / were</b> = the past (yesterday, last week, last year).</p>
+<p class="ru">Сейчас — am/is/are. В прошлом — was/were. Смотрите мультик и переключайте кнопки.</p>
+<div class="bar"><i data-bar="1" style="background:linear-gradient(90deg,#7FC8E8,#B6E4F6)"></i></div></div>
+</div>
+
+<div class="card dk">
+<div class="ch"><h3 class="ct"><span class="n">🎬</span>Cartoon: Today &amp; Yesterday</h3></div>
+<div class="stage">
+<svg class="sc" viewBox="0 0 620 260" role="img" aria-label="Winter garden today and yesterday">
+<defs><linearGradient id="n1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123049"/><stop offset="1" stop-color="#1C3160"/></linearGradient>
+<linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FC8E8"/><stop offset="1" stop-color="#FDF4E2"/></linearGradient></defs>
+<rect width="620" height="260" rx="14" fill="url(#n1)"/>
+<rect id="s1day" width="620" height="260" rx="14" fill="url(#d1)" opacity="0" style="transition:opacity .8s"/>
+<circle id="s1moon" cx="530" cy="54" r="22" fill="#FFF6DC" style="transition:opacity .8s"/>
+<circle id="s1sun" cx="530" cy="54" r="26" fill="#F2B544" opacity="0" style="transition:opacity .8s"/>
+<path d="M0 196h620v64H0z" fill="#F4F8FF"/><path d="M0 196h620" stroke="#CBE6F3" stroke-width="3"/>
+<g id="s1flakes" style="transition:opacity .8s"><circle cx="70" cy="50" r="3" fill="#fff"/><circle cx="170" cy="96" r="2.5" fill="#fff"/><circle cx="290" cy="36" r="3" fill="#fff"/><circle cx="400" cy="86" r="2.5" fill="#fff"/><circle cx="480" cy="130" r="3" fill="#fff"/><circle cx="580" cy="60" r="2.5" fill="#fff"/><circle cx="230" cy="150" r="2.5" fill="#fff"/></g>
+<g><rect x="44" y="122" width="140" height="76" rx="5" fill="#FFFDF7" stroke="#C6D6EC" stroke-width="3"/><path d="M34 124l80-48 80 48z" fill="#E0526B" stroke="#A8324A" stroke-width="3" stroke-linejoin="round"/><rect id="s1win" x="66" y="142" width="40" height="36" rx="4" fill="#F2B544"/><rect x="132" y="148" width="30" height="50" rx="4" fill="#7A4A2A"/><text x="114" y="222" text-anchor="middle" font-family="Caveat,cursive" font-size="19" fill="#4C5C7E">at home</text></g>
+<g><path d="M470 96l44 62h-24l36 50H414l36-50h-24z" fill="#2E9B78" stroke="#1B6B52" stroke-width="3" stroke-linejoin="round"/><rect x="458" y="208" width="22" height="14" fill="#7A4A2A"/><circle cx="452" cy="164" r="5" fill="#F2B544"/><circle cx="488" cy="184" r="5" fill="#E0526B"/><circle cx="470" cy="132" r="5" fill="#7FC8E8"/></g>
+<g id="s1kidsG" style="transition:opacity .7s">
+<g><path d="M300 196v-28c0-8 5-12 12-12s12 4 12 12v28z" fill="#E0526B"/><circle cx="312" cy="146" r="12" fill="#F7DFCB"/><path d="M300 144c0-9 6-14 12-14s12 5 12 14z" fill="#B08CE8"/><circle cx="308" cy="148" r="1.7" fill="#14203C"/><circle cx="316" cy="148" r="1.7" fill="#14203C"/></g>
+<g><path d="M340 196v-24c0-8 5-11 11-11s11 3 11 11v24z" fill="#7FC8E8"/><circle cx="351" cy="152" r="11" fill="#F7DFCB"/><path d="M340 150c0-9 5-13 11-13s11 4 11 13z" fill="#F2B544"/><circle cx="347" cy="154" r="1.7" fill="#14203C"/><circle cx="355" cy="154" r="1.7" fill="#14203C"/></g>
+<text x="330" y="222" text-anchor="middle" font-family="Caveat,cursive" font-size="19" fill="#4C5C7E">in the garden</text></g>
+<g id="s1kidsH" opacity="0" style="transition:opacity .7s">
+<g><path d="M196 196v-26c0-8 5-12 11-12s11 4 11 12v26z" fill="#E0526B"/><circle cx="207" cy="148" r="11" fill="#F7DFCB"/><path d="M196 146c0-9 5-13 11-13s11 4 11 13z" fill="#B08CE8"/></g>
+<g><path d="M228 196v-22c0-7 4-11 10-11s10 4 10 11v22z" fill="#7FC8E8"/><circle cx="238" cy="154" r="10" fill="#F7DFCB"/><path d="M228 152c0-8 4-12 10-12s10 4 10 12z" fill="#F2B544"/></g></g>
+<g id="s1smBig" style="transition:opacity .7s"><circle cx="270" cy="176" r="22" fill="#fff" stroke="#CBE6F3" stroke-width="2.5"/><circle cx="270" cy="142" r="16" fill="#fff" stroke="#CBE6F3" stroke-width="2.5"/><circle cx="264" cy="139" r="2.2" fill="#14203C"/><circle cx="276" cy="139" r="2.2" fill="#14203C"/><path d="M270 144l11 4-11 3z" fill="#FF8A5B"/><path d="M254 128h32" stroke="#E0526B" stroke-width="5" stroke-linecap="round"/><path d="M259 116h22v12h-22z" fill="#14203C"/></g>
+<g id="s1smSmall" opacity="0" style="transition:opacity .7s"><circle cx="270" cy="188" r="11" fill="#fff" stroke="#CBE6F3" stroke-width="2"/><circle cx="270" cy="171" r="8" fill="#fff" stroke="#CBE6F3" stroke-width="2"/><circle cx="267" cy="169" r="1.5" fill="#14203C"/><circle cx="273" cy="169" r="1.5" fill="#14203C"/><path d="M270 172l7 2-7 2z" fill="#FF8A5B"/></g>
+</svg>
+<div class="ctl" id="c1-chips"></div>
+<div class="ctl"><button class="btn sm gold" type="button" data-play="c1">▶ Play</button><button class="say" type="button" data-say="c1">🔊 listen</button></div>
+<div class="cap" id="c1-cap"></div>
+</div></div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">1.1</span>am / is / are — NOW</h3><span class="hintline" style="font-size:12.5px;color:var(--ink3);font-weight:700">tap a line to hear it 🔊</span></div>
+<div class="tbl" id="tblNow"></div>
+<div class="chips" id="ansNow"></div>
+<div class="note"><b>Short forms:</b> I<b>’m</b>, he<b>’s</b>, she<b>’s</b>, it<b>’s</b>, we<b>’re</b>, you<b>’re</b>, they<b>’re</b> · is not = <b>isn’t</b> · are not = <b>aren’t</b> · <b>I’m not</b>.</div>
+</div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">1.2</span>was / were — THE PAST</h3><span style="font-size:12.5px;color:var(--ink3);font-weight:700">yesterday · last week · last year</span></div>
+<div class="tbl" id="tblPast"></div>
+<div class="chips" id="ansPast"></div>
+<div class="note"><b>am / is → was</b> · <b>are → were</b> · was not = <b>wasn’t</b> · were not = <b>weren’t</b>.<br>Last year Rachel <b>was</b> 22, so she <b>is</b> 23 now. · We <b>were</b> hungry, but we <b>weren’t</b> tired.</div>
+</div>
+
+<div class="card dk" style="padding:0;overflow:hidden">
+<div class="mach" style="border:0;border-radius:22px">
+<div class="mh"><b>🔧 Sentence machine</b><span style="font-size:12px;font-weight:800;color:#7A5A16">собери предложение</span><button class="btn sm holly" type="button" id="mRand" style="margin-left:auto">🎲 Random</button></div>
+<div class="mb"><div class="mc">
+<div><label for="mWho">Who? · кто</label><select id="mWho"></select></div>
+<div><label for="mWhat">What? · какой / где</label><select id="mWhat"></select></div>
+<div><label>When? · когда</label><div class="seg" id="mTense"><button type="button" data-v="now" class="on">now</button><button type="button" data-v="past">past</button></div></div>
+<div><label>Type · тип</label><div class="seg" id="mType"><button type="button" data-v="p" class="on">+</button><button type="button" data-v="n">−</button><button type="button" data-v="q">?</button></div></div>
+<button class="say" type="button" id="mSay">🔊 listen</button>
+</div>
+<div class="mo"><div class="ph" id="mOut"></div><div class="pg" id="mGl"></div><div class="sa" id="mShort"></div></div>
+</div></div></div>
+
+<div class="ex" data-ex="1.3" data-sec="1">
+<div class="ch"><h3 class="ct"><span class="n">1.3</span>Where were these people at 3 o’clock yesterday afternoon?</h3><span class="pill">Not started</span></div>
+<p class="task">Choose <b>was / were</b> and the place.<span class="ru">Где они были вчера в 3 часа дня? №1 — образец.</span></p>
+<div class="qs">
+<div class="q example" data-why="Joe = he → was"><p class="s"><i class="ico">🛏️</i><i class="n">1</i>Joe <span class="pk" data-a="was"><button class="on" disabled>was</button><button disabled>were</button></span> <select class="gp" data-a="in bed" data-bank="places" disabled><option selected>in bed</option></select>.<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="Jack and Kate = they → were"><p class="s"><i class="ico">🎬</i><i class="n">2</i>Jack and Kate <span class="pk" data-a="were"><button>was</button><button>were</button></span> <select class="gp" data-a="at the cinema" data-bank="places"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="Sue = she → was"><p class="s"><i class="ico">🚉</i><i class="n">3</i>Sue <span class="pk" data-a="was"><button>was</button><button>were</button></span> <select class="gp" data-a="at the station" data-bank="places"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="Mr and Mrs Hall = they → were"><p class="s"><i class="ico">🍽️</i><i class="n">4</i>Mr and Mrs Hall <span class="pk" data-a="were"><button>was</button><button>were</button></span> <select class="gp" data-a="at a restaurant" data-bank="places"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="Ben = he → was"><p class="s"><i class="ico">🏖️</i><i class="n">5</i>Ben <span class="pk" data-a="was"><button>was</button><button>were</button></span> <select class="gp" data-a="on the beach" data-bank="places"></select>.</p><div class="fb"></div></div>
+<div class="q" data-free="1" data-why="your own answer: I was at home / at school…"><p class="s"><i class="ico">✍️</i><i class="n">6</i>And you? I <input class="gp" data-free="^i was .+" size="22" placeholder="was …"></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="1.4" data-sec="1">
+<div class="ch"><h3 class="ct"><span class="n">1.4</span>Write am/is/are (present) or was/were (past).</h3><span class="pill">Not started</span></div>
+<p class="task">Look at the yellow time words: <b>now, today</b> → present; <b>yesterday, last night</b> → past.<span class="ru">Смотрите на слова-подсказки.</span></p>
+<div class="qs">
+<div class="q example" data-why="last year → was · now → is"><p class="s"><i class="n">1</i>Last year she <input class="gp" data-a="was" size="5" value="was" readonly> 22, so she <input class="gp" data-a="is" size="5" value="is" readonly> 23 <mark>now</mark>.<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="today → is · yesterday → was"><p class="s"><i class="n">2</i><mark>Today</mark> the weather <input class="gp" data-a="is" size="5"> nice, but <mark>yesterday</mark> it <input class="gp" data-a="was" size="5"> very cold.</p><div class="fb"></div></div>
+<div class="q" data-why="I + am (now)"><p class="s"><i class="n">3</i>I <input class="gp" data-a="am|'m" size="5"> hungry. Can I have something to eat?</p><div class="fb"></div></div>
+<div class="q" data-why="last night → was"><p class="s"><i class="n">4</i>I feel fine this morning, but I <input class="gp" data-a="was" size="5"> very tired <mark>last night</mark>.</p><div class="fb"></div></div>
+<div class="q" data-why="you + were (past)"><p class="s"><i class="n">5</i>Where <input class="gp" data-a="were" size="6"> you at 11 o’clock <mark>last Friday morning</mark>?</p><div class="fb"></div></div>
+<div class="q" data-why="they + are (now)"><p class="s"><i class="n">6</i>Don’t buy those shoes. They <input class="gp" data-a="are|'re" size="5"> very expensive.</p><div class="fb"></div></div>
+<div class="q" data-why="you bought it before → Was"><p class="s"><i class="n">7</i>I like your new jacket. <input class="gp" data-a="was" size="5"> it expensive?</p><div class="fb"></div></div>
+<div class="q" data-why="this time last year → was"><p class="s"><i class="n">8</i><mark>This time last year</mark> I <input class="gp" data-a="was" size="5"> in Paris.</p><div class="fb"></div></div>
+<div class="q" data-why="now → are · a few minutes ago → were"><p class="s"><i class="n">9</i>‘Where <input class="gp" data-a="are" size="5"> Sam and Joe?’ ‘I don’t know. They <input class="gp" data-a="were" size="5"> here <mark>a few minutes ago</mark>.’</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="1.5" data-sec="1">
+<div class="ch"><h3 class="ct"><span class="n">1.5</span>Write was / were or wasn’t / weren’t.</h3><span class="pill">Not started</span></div>
+<p class="task">Read the whole sentence — the meaning tells you + or −.<span class="ru">Утверждение или отрицание в прошлом.</span></p>
+<div class="qs">
+<div class="q example" data-why="small = yes · not clean = no"><p class="s"><i class="n">1</i>We weren’t happy with the hotel. Our room <input class="gp" data-a="was" size="6" value="was" readonly> very small and it <input class="gp" data-a="wasn't|was not" size="8" value="wasn’t" readonly> clean.<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="he was ill → he wasn’t at work"><p class="s"><i class="n">2</i>Mark <input class="gp" data-a="wasn't|was not" size="8"> at work last week because he <input class="gp" data-a="was" size="6"> ill. He’s better now.</p><div class="fb"></div></div>
+<div class="q" data-why="holiday = it → was · banks = they → were"><p class="s"><i class="n">3</i>Yesterday <input class="gp" data-a="was" size="6"> a public holiday, so the banks <input class="gp" data-a="were" size="6"> closed. They’re open today.</p><div class="fb"></div></div>
+<div class="q" data-why="they → were · Kate → was · but Ben → wasn’t"><p class="s"><i class="n">4</i>‘<input class="gp" data-a="were" size="6"> Kate and Ben at the party?’ ‘Kate <input class="gp" data-a="was" size="6"> there, but Ben <input class="gp" data-a="wasn't|was not" size="8">.’</p><div class="fb"></div></div>
+<div class="q" data-why="before → were"><p class="s"><i class="n">5</i>‘Where are my keys? They <input class="gp" data-a="were" size="6"> on the table, but they’re not there now.’</p><div class="fb"></div></div>
+<div class="q" data-why="not at home → weren’t · question → were"><p class="s"><i class="n">6</i>You <input class="gp" data-a="weren't|were not" size="8"> at home last night. Where <input class="gp" data-a="were" size="6"> you?</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="1.6" data-sec="1">
+<div class="ch"><h3 class="ct"><span class="n">1.6</span>Write questions from these words + was / were.</h3><span class="pill">Not started</span></div>
+<p class="task">Put the words in the right order and add <b>was</b> or <b>were</b>. The answer appears when your question is correct.<span class="ru">Составьте вопрос. Ответ появится справа внизу.</span></p>
+<div class="qs">
+<div class="q example" data-why="Why + were + you …?" data-reply="The traffic was bad."><p class="s"><span class="hintw">late / you / this morning / why?</span><br><i class="n">1</i><input class="gp" data-a="Why were you late this morning?" size="34" value="Why were you late this morning?" readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="Was + your exam + difficult?" data-reply="No, it was easy."><p class="s"><span class="hintw">difficult / your exam?</span><br><i class="n">2</i><input class="gp" data-a="Was your exam difficult?" size="34"></p><div class="fb"></div></div>
+<div class="q" data-why="Where + were + Sue and Chris + last week?" data-reply="They were on holiday."><p class="s"><span class="hintw">last week / where / Sue and Chris?</span><br><i class="n">3</i><input class="gp" data-a="Where were Sue and Chris last week?" size="34"></p><div class="fb"></div></div>
+<div class="q" data-why="How much + was + your new camera?" data-reply="A hundred pounds."><p class="s"><span class="hintw">your new camera / how much?</span><br><i class="n">4</i><input class="gp" data-a="How much was your new camera?" size="34"></p><div class="fb"></div></div>
+<div class="q" data-why="Why + were + you + angry + yesterday?" data-reply="Because you were late."><p class="s"><span class="hintw">angry / you / yesterday / why?</span><br><i class="n">5</i><input class="gp" data-a="Why were you angry yesterday?" size="34"></p><div class="fb"></div></div>
+<div class="q" data-why="Was + the weather + nice + last week?" data-reply="Yes, it was beautiful."><p class="s"><span class="hintw">nice / the weather / last week?</span><br><i class="n">6</i><input class="gp" data-a="Was the weather nice last week?" size="34"></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+</div></section>
+
+<!-- ═════════ 2 ═════════ -->
+<section class="sec" id="s2"><div class="wrap">
+<div class="sh">
+<svg class="ball" viewBox="0 0 70 82" aria-hidden="true"><rect x="28" y="0" width="14" height="11" rx="3" fill="#E0526B"/><path d="M35 11v6" stroke="#E0526B" stroke-width="3"/><circle cx="35" cy="48" r="30" fill="#F2B544"/><circle cx="25" cy="37" r="8" fill="#fff" opacity=".5"/><path d="M5 48h60" stroke="#8A5F14" stroke-width="4"/><text x="35" y="58" text-anchor="middle" font-family="Playfair Display,serif" font-weight="900" font-size="26" fill="#4A3208">2</text></svg>
+<div><span class="lab" style="background:#3A301A;color:#F2B544">Lesson 2 · вопросы</span>
+<h2>Where? What? Who? <em>How? Why?</em></h2>
+<p class="sub">Question word + <b>am / is / are</b> + person or thing. Click a question word — the picture answers you.</p>
+<p class="ru">Вопросительное слово + am/is/are + кто/что. Нажимайте слова под картинкой.</p>
+<div class="bar"><i data-bar="2" style="background:linear-gradient(90deg,#F2B544,#FFD98A)"></i></div></div>
+</div>
+
+<div class="card dk">
+<div class="ch"><h3 class="ct"><span class="n">🎬</span>Cartoon: The question snow-globe</h3></div>
+<div class="stage">
+<svg class="sc" viewBox="0 0 620 260" role="img" aria-label="Christmas scene with objects to ask about">
+<rect width="620" height="260" rx="14" fill="#123049"/><circle cx="80" cy="52" r="20" fill="#FFF6DC" opacity=".9"/>
+<path d="M0 196h620v64H0z" fill="#F4F8FF"/><path d="M0 196h620" stroke="#CBE6F3" stroke-width="3"/>
+<g><path d="M160 74l50 70h-26l40 58H96l40-58h-26z" fill="#2E9B78" stroke="#1B6B52" stroke-width="3" stroke-linejoin="round"/><rect x="146" y="202" width="26" height="14" fill="#7A4A2A"/><circle cx="140" cy="146" r="5" fill="#E0526B"/><circle cx="182" cy="170" r="5" fill="#F2B544"/><circle cx="160" cy="108" r="5" fill="#7FC8E8"/></g>
+<g><rect x="124" y="170" width="50" height="32" rx="5" fill="#E0526B" stroke="#A8324A" stroke-width="2.5"/><rect x="143" y="170" width="12" height="32" fill="#F2B544"/><rect x="124" y="182" width="50" height="9" fill="#F2B544"/></g>
+<g><circle cx="280" cy="176" r="24" fill="#fff" stroke="#CBE6F3" stroke-width="2.5"/><circle cx="280" cy="140" r="17" fill="#fff" stroke="#CBE6F3" stroke-width="2.5"/><circle cx="274" cy="137" r="2.2" fill="#14203C"/><circle cx="286" cy="137" r="2.2" fill="#14203C"/><path d="M280 142l11 4-11 3z" fill="#FF8A5B"/><path d="M261 155q19 9 38 0l4 11q-23 9-46 0z" fill="#E0526B"/></g>
+<g><path d="M386 196v-42c0-11 8-19 19-19s19 8 19 19v42z" fill="#E0526B"/><circle cx="405" cy="126" r="17" fill="#F7DFCB"/><path d="M388 122q17-24 34 0z" fill="#E0526B"/><circle cx="422" cy="108" r="6" fill="#fff"/><path d="M389 134q16 21 32 0q-4 24-16 24t-16-24z" fill="#fff"/><circle cx="398" cy="124" r="2" fill="#14203C"/><circle cx="412" cy="124" r="2" fill="#14203C"/><rect x="384" y="166" width="42" height="9" fill="#14203C"/><rect x="399" y="164" width="13" height="13" rx="3" fill="#F2B544"/></g>
+<g><path d="M486 196v-30c0-9 6-14 13-14s13 5 13 14v30z" fill="#2E9B78"/><circle cx="499" cy="142" r="13" fill="#F7DFCB"/><path d="M486 138l13-22 13 22z" fill="#2E9B78"/><circle cx="499" cy="116" r="4" fill="#F2B544"/><circle cx="494" cy="143" r="1.8" fill="#14203C"/><circle cx="504" cy="143" r="1.8" fill="#14203C"/><path d="M494 149q5 4 10 0" stroke="#A8324A" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
+<g><rect x="540" y="178" width="34" height="13" rx="3" fill="#7FC8E8" stroke="#22688A" stroke-width="2"/><path d="M536 196h42" stroke="#8593B0" stroke-width="4" stroke-linecap="round"/><rect x="544" y="168" width="12" height="10" fill="#B08CE8"/><text x="557" y="220" text-anchor="middle" font-family="Caveat,cursive" font-size="17" fill="#4C5C7E">£50</text></g>
+<g id="s2ring" style="transition:transform .6s cubic-bezier(.3,1.2,.4,1)"><circle r="32" fill="none" stroke="#F2B544" stroke-width="4" stroke-dasharray="8 7"/><circle r="42" fill="none" stroke="#F2B544" stroke-width="2" opacity=".45"/></g>
+</svg>
+<div class="ctl" id="c2-chips"></div>
+<div class="ctl"><button class="btn sm gold" type="button" data-play="c2">▶ Take the tour</button><button class="say" type="button" data-say="c2">🔊 listen</button></div>
+<div class="cap" id="c2-cap"></div>
+</div></div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">2.1</span>Question words</h3><span style="font-size:12.5px;color:var(--ink3);font-weight:700">tap a line to hear it 🔊</span></div>
+<div class="rules r3" id="wCards"></div>
+<div class="note"><b>what’s</b> = what is · <b>who’s</b> = who is · <b>how’s</b> = how is · <b>where’s</b> = where is.<br><b>Where’s</b> Lucy? · <b>Who’s</b> that man? · <b>What’s</b> the time? · <b>How’s</b> your father?</div>
+</div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">2.2</span>Word order + short answers</h3><span style="font-size:12.5px;color:var(--ink3);font-weight:700">tap the parts</span></div>
+<div class="fm" id="wFm"><button class="fp on" type="button" data-tip="0">Where / What / Who / How / Why</button><span class="plus">+</span><button class="fp" type="button" data-tip="1">am / is / are</button><span class="plus">+</span><button class="fp" type="button" data-tip="2">your mother / you / the shops</button><span class="plus">+</span><button class="fp" type="button" data-tip="3">… ?</button></div>
+<div class="tip" id="wTip"></div>
+<div class="tbl" id="tblShort" style="margin-top:14px"></div>
+<div class="chips" id="ansShort"></div>
+</div>
+
+<div class="ex" data-ex="2.3" data-sec="2">
+<div class="ch"><h3 class="ct"><span class="n">2.3</span>Find the right answers for the questions.</h3><span class="pill">Not started</span></div>
+<p class="task">Choose the answer for each question.<span class="ru">Подберите ответ к каждому вопросу.</span></p>
+<div class="qs">
+<div class="q example" data-why="Where’s the camera? → In your bag."><p class="s"><i class="n">1</i>Where’s the camera? → <select class="gp" data-a="In your bag." data-bank="b23" disabled><option selected>In your bag.</option></select><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="Is your car blue? → No, it’s black."><p class="s"><i class="n">2</i>Is your car blue? → <select class="gp" data-a="No, it’s black." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="Is Kate from London? → No, she’s American."><p class="s"><i class="n">3</i>Is Kate from London? → <select class="gp" data-a="No, she’s American." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="Am I late? → Yes, you are."><p class="s"><i class="n">4</i>Am I late? → <select class="gp" data-a="Yes, you are." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="Where’s Amy from? → London."><p class="s"><i class="n">5</i>Where’s Amy from? → <select class="gp" data-a="London." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="What colour is your bag? → Black."><p class="s"><i class="n">6</i>What colour is your bag? → <select class="gp" data-a="Black." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="Are you hungry? → No, I’m not."><p class="s"><i class="n">7</i>Are you hungry? → <select class="gp" data-a="No, I’m not." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="How is George? → Very well."><p class="s"><i class="n">8</i>How is George? → <select class="gp" data-a="Very well." data-bank="b23"></select></p><div class="fb"></div></div>
+<div class="q" data-why="Who’s that woman? → My sister."><p class="s"><i class="n">9</i>Who’s that woman? → <select class="gp" data-a="My sister." data-bank="b23"></select></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="2.4" data-sec="2">
+<div class="ch"><h3 class="ct"><span class="n">2.4</span>Make questions with these words.</h3><span class="pill">Not started</span></div>
+<p class="task">Use all the words. Start with a capital letter.<span class="ru">Составьте вопросы из слов.</span></p>
+<div class="qs">
+<div class="q example" data-why="Is + your mother + at home?"><p class="s"><span class="hintw">is / at home / your mother</span><br><i class="n">1</i><input class="gp" data-a="Is your mother at home?" size="32" value="Is your mother at home?" readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q example" data-why="Are + your parents + well?"><p class="s"><span class="hintw">your parents / are / well</span><br><i class="n">2</i><input class="gp" data-a="Are your parents well?" size="32" value="Are your parents well?" readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="Is + your job + interesting?"><p class="s"><span class="hintw">interesting / is / your job</span><br><i class="n">3</i><input class="gp" data-a="Is your job interesting?" size="32"></p><div class="fb"></div></div>
+<div class="q" data-why="Are + the shops + open today?"><p class="s"><span class="hintw">the shops / are / open today</span><br><i class="n">4</i><input class="gp" data-a="Are the shops open today?" size="32"></p><div class="fb"></div></div>
+<div class="q" data-why="Where + are + you + from?"><p class="s"><span class="hintw">from / where / you / are</span><br><i class="n">5</i><input class="gp" data-a="Where are you from?" size="32"></p><div class="fb"></div></div>
+<div class="q" data-why="Are + you + interested in sport?"><p class="s"><span class="hintw">interested in sport / you / are</span><br><i class="n">6</i><input class="gp" data-a="Are you interested in sport?" size="32"></p><div class="fb"></div></div>
+<div class="q" data-why="Is + the station + near here?"><p class="s"><span class="hintw">is / near here / the station</span><br><i class="n">7</i><input class="gp" data-a="Is the station near here?" size="32"></p><div class="fb"></div></div>
+<div class="q" data-why="Are + your children + at school?"><p class="s"><span class="hintw">at school / are / your children</span><br><i class="n">8</i><input class="gp" data-a="Are your children at school?" size="32"></p><div class="fb"></div></div>
+<div class="q" data-why="Why + are + you + late?"><p class="s"><span class="hintw">you / are / late / why</span><br><i class="n">9</i><input class="gp" data-a="Why are you late?" size="32"></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="2.5" data-sec="2">
+<div class="ch"><h3 class="ct"><span class="n">2.5</span>Complete the questions: What… / Who… / Where… / How…</h3><span class="pill">Not started</span></div>
+<p class="task">Write the question word <b>and</b> is / are. The answer helps you.<span class="ru">Вставьте вопросительное слово + is/are.</span></p>
+<div class="qs">
+<div class="q example" data-why="How are …? = как дела" data-reply="They’re very well."><p class="s"><i class="n">1</i><input class="gp" data-a="How are" size="14" value="How are" readonly> your parents?<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="place → Where is" data-reply="At the end of the street."><p class="s"><i class="n">2</i><input class="gp" data-a="Where is|Where's" size="14"> the bus stop?</p><div class="fb"></div></div>
+<div class="q" data-why="age → How old are" data-reply="Five, six and ten."><p class="s"><i class="n">3</i><input class="gp" data-a="How old are" size="14"> your children?</p><div class="fb"></div></div>
+<div class="q" data-why="price → How much are" data-reply="£1.50 a kilo."><p class="s"><i class="n">4</i><input class="gp" data-a="How much are" size="14"> these oranges?</p><div class="fb"></div></div>
+<div class="q" data-why="thing → What is" data-reply="Skiing."><p class="s"><i class="n">5</i><input class="gp" data-a="What is|What's" size="14"> your favourite sport?</p><div class="fb"></div></div>
+<div class="q" data-why="person → Who is" data-reply="That’s my father."><p class="s"><i class="n">6</i><input class="gp" data-a="Who is|Who's" size="14"> the man in this photo?</p><div class="fb"></div></div>
+<div class="q" data-why="colour → What colour are" data-reply="Black."><p class="s"><i class="n">7</i><input class="gp" data-a="What colour are|What color are" size="16"> your new shoes?</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="2.6" data-sec="2">
+<div class="ch"><h3 class="ct"><span class="n">2.6</span>Write the questions. You are talking to Paul.</h3><span class="pill">Not started</span></div>
+<p class="task">Ask Paul. His answers appear when your question is correct.<span class="ru">Задайте вопросы Полу.</span></p>
+<div class="qs">
+<div class="q example" data-why="What’s your name?" data-reply="Paul."><p class="s"><span class="hintw">name?</span><br><i class="n">1</i><input class="gp" data-a="What's your name?|What is your name?" size="30" value="What’s your name?" readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="Are you American?" data-reply="No, I’m Australian."><p class="s"><span class="hintw">American?</span><br><i class="n">2</i><input class="gp" data-a="Are you American?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="How old are you?" data-reply="I’m 30."><p class="s"><span class="hintw">how old?</span><br><i class="n">3</i><input class="gp" data-a="How old are you?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="Are you a teacher?" data-reply="No, I’m a lawyer."><p class="s"><span class="hintw">a teacher?</span><br><i class="n">4</i><input class="gp" data-a="Are you a teacher?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="Are you married?" data-reply="Yes, I am."><p class="s"><span class="hintw">married?</span><br><i class="n">5</i><input class="gp" data-a="Are you married?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="Is your wife a lawyer?" data-reply="No, she’s a designer."><p class="s"><span class="hintw">wife a lawyer?</span><br><i class="n">6</i><input class="gp" data-a="Is your wife a lawyer?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="Where’s she from?" data-reply="She’s Italian."><p class="s"><span class="hintw">from?</span><br><i class="n">7</i><input class="gp" data-a="Where is she from?|Where's she from?|Where is your wife from?|Where's your wife from?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="What’s her name?" data-reply="Anna."><p class="s"><span class="hintw">her name?</span><br><i class="n">8</i><input class="gp" data-a="What's her name?|What is her name?" size="30"></p><div class="fb"></div></div>
+<div class="q" data-why="How old is she?" data-reply="She’s 27."><p class="s"><span class="hintw">how old?</span><br><i class="n">9</i><input class="gp" data-a="How old is she?|How old is your wife?|How old is Anna?" size="30"></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="2.7" data-sec="2">
+<div class="ch"><h3 class="ct"><span class="n">2.7</span>Write short answers about you.</h3><span class="pill">Not started</span></div>
+<p class="task">Answer about <b>yourself</b>: Yes, I am. / No, I’m not. / Yes, it is. / No, they aren’t. Both answers are correct!<span class="ru">Отвечайте о себе. Yes и No — оба верны.</span></p>
+<div class="qs">
+<div class="q example" data-why="No, I’m not."><p class="s"><i class="n">1</i>Are you married? <input class="gp" data-a="No, I'm not.|No, I am not.|Yes, I am." size="18" value="No, I’m not." readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="Yes, I am. / No, I’m not."><p class="s"><i class="n">2</i>Are you thirsty? <input class="gp" data-a="Yes, I am.|No, I'm not.|No, I am not." size="18"></p><div class="fb"></div></div>
+<div class="q" data-why="Yes, it is. / No, it isn’t."><p class="s"><i class="n">3</i>Is it cold today? <input class="gp" data-a="Yes, it is.|No, it isn't.|No, it's not.|No, it is not." size="18"></p><div class="fb"></div></div>
+<div class="q" data-why="Yes, they are. / No, they aren’t."><p class="s"><i class="n">4</i>Are your hands cold? <input class="gp" data-a="Yes, they are.|No, they aren't.|No, they're not.|No, they are not." size="18"></p><div class="fb"></div></div>
+<div class="q" data-why="Yes, it is. / No, it isn’t."><p class="s"><i class="n">5</i>Is it dark now? <input class="gp" data-a="Yes, it is.|No, it isn't.|No, it's not.|No, it is not." size="18"></p><div class="fb"></div></div>
+<div class="q" data-why="Yes, I am. / No, I’m not."><p class="s"><i class="n">6</i>Are you a teacher? <input class="gp" data-a="Yes, I am.|No, I'm not.|No, I am not." size="18"></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+</div></section>
+
+<!-- ═════════ 3 ═════════ -->
+<section class="sec" id="s3"><div class="wrap">
+<div class="sh">
+<svg class="ball" viewBox="0 0 70 82" aria-hidden="true"><rect x="28" y="0" width="14" height="11" rx="3" fill="#F2B544"/><path d="M35 11v6" stroke="#F2B544" stroke-width="3"/><circle cx="35" cy="48" r="30" fill="#E0526B"/><circle cx="25" cy="37" r="8" fill="#fff" opacity=".4"/><path d="M5 48h60" stroke="#A8324A" stroke-width="4"/><text x="35" y="58" text-anchor="middle" font-family="Playfair Display,serif" font-weight="900" font-size="26" fill="#fff">3</text></svg>
+<div><span class="lab" style="background:#3E1A24;color:#F58C9E">Lesson 3 · сколько</span>
+<h2>much <em>/</em> many <em>/</em> a lot of</h2>
+<p class="sub"><b>many</b> + things you can count (presents, letters). <b>much</b> + things you cannot count (snow, milk). <b>a lot of</b> works with both.</p>
+<p class="ru">many — можно посчитать (штучки). much — нельзя посчитать. a lot of — для всех.</p>
+<div class="bar"><i data-bar="3" style="background:linear-gradient(90deg,#E0526B,#F58C9E)"></i></div></div>
+</div>
+
+<div class="card dk">
+<div class="ch"><h3 class="ct"><span class="n">🎬</span>Cartoon: Santa’s counting sack</h3></div>
+<div class="stage">
+<svg class="sc" viewBox="0 0 620 260" role="img" aria-label="A sack filling with presents or snow">
+<rect width="620" height="260" rx="14" fill="#1C1A3A"/><circle cx="550" cy="52" r="24" fill="#FFF6DC" opacity=".85"/>
+<path d="M0 214h620v46H0z" fill="#F4F8FF" opacity=".92"/>
+<defs><clipPath id="ck"><path d="M222 104h176l30 112q4 16-16 16H208q-20 0-16-16z"/></clipPath></defs>
+<path d="M222 104h176l30 112q4 16-16 16H208q-20 0-16-16z" fill="#7A4A2A" stroke="#5A3418" stroke-width="4" stroke-linejoin="round"/>
+<g clip-path="url(#ck)"><rect id="s3fill" x="190" y="232" width="240" height="0" fill="#EAF6FC" style="transition:height .8s cubic-bezier(.3,1,.3,1),y .8s cubic-bezier(.3,1,.3,1),fill .4s"/></g>
+<g id="s3count" style="transition:opacity .5s">
+<rect x="238" y="180" width="34" height="28" rx="5" fill="#E0526B"/><rect x="252" y="180" width="6" height="28" fill="#FFFDF7"/>
+<rect x="286" y="186" width="34" height="28" rx="5" fill="#7FC8E8"/><rect x="300" y="186" width="6" height="28" fill="#FFFDF7"/>
+<rect x="334" y="180" width="34" height="28" rx="5" fill="#F2B544"/><rect x="348" y="180" width="6" height="28" fill="#FFFDF7"/>
+<rect x="262" y="146" width="34" height="28" rx="5" fill="#B08CE8"/><rect x="276" y="146" width="6" height="28" fill="#FFFDF7"/>
+<g font-family="Playfair Display,serif" font-weight="900" font-size="19" fill="#F2B544"><text x="255" y="174" text-anchor="middle">1</text><text x="303" y="180" text-anchor="middle">2</text><text x="351" y="174" text-anchor="middle">3</text><text x="279" y="140" text-anchor="middle">4</text></g></g>
+<g id="s3more" opacity="0" style="transition:opacity .5s">
+<rect x="310" y="146" width="34" height="28" rx="5" fill="#3FA98A"/><rect x="324" y="146" width="6" height="28" fill="#FFFDF7"/>
+<rect x="358" y="152" width="34" height="28" rx="5" fill="#FF8A5B"/><rect x="372" y="152" width="6" height="28" fill="#FFFDF7"/>
+<rect x="238" y="112" width="34" height="28" rx="5" fill="#7FC8E8"/><rect x="252" y="112" width="6" height="28" fill="#FFFDF7"/>
+<rect x="286" y="112" width="34" height="28" rx="5" fill="#E0526B"/><rect x="300" y="112" width="6" height="28" fill="#FFFDF7"/>
+<g font-family="Playfair Display,serif" font-weight="900" font-size="19" fill="#F2B544"><text x="327" y="140" text-anchor="middle">5</text><text x="375" y="146" text-anchor="middle">6</text><text x="255" y="106" text-anchor="middle">7</text><text x="303" y="106" text-anchor="middle">8</text></g></g>
+<path d="M216 104q94-32 188 0q-94 24-188 0z" fill="#A8672F" stroke="#5A3418" stroke-width="3"/>
+<text id="s3lbl" x="310" y="252" text-anchor="middle" font-family="Caveat,cursive" font-size="21" fill="#4C5C7E">many presents</text>
+<text x="76" y="106" font-family="Caveat,cursive" font-size="23" fill="#7FC8E8">1, 2, 3…</text><text x="76" y="130" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#8FA3C6">countable</text>
+<text x="492" y="106" font-family="Caveat,cursive" font-size="23" fill="#B08CE8">≈ ≈ ≈</text><text x="492" y="130" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#8FA3C6">uncountable</text>
+</svg>
+<div class="ctl" id="c3-chips"></div>
+<div class="ctl"><button class="sb" type="button" id="c3lot">✨ a lot of</button><button class="btn sm holly" type="button" data-play="c3">▶ Play</button><button class="say" type="button" data-say="c3">🔊 listen</button></div>
+<div class="cap" id="c3-cap"></div>
+</div>
+<div class="rules r3" style="margin-top:16px">
+<div class="rl holly"><h4>much</h4><div class="s2">+ uncountable</div><ul><li>much <b>snow</b></li><li>much <b>milk</b></li><li>much <b>money</b></li><li>much <b>time</b></li></ul><div class="h">нельзя посчитать</div></div>
+<div class="rl ice"><h4>many</h4><div class="s2">+ plural (‑s)</div><ul><li>many <b>presents</b></li><li>many <b>letters</b></li><li>many <b>people</b></li><li>many <b>books</b></li></ul><div class="h">можно посчитать</div></div>
+<div class="rl gold"><h4>a lot of</h4><div class="s2">+ both types</div><ul><li>a lot of <b>snow</b></li><li>a lot of <b>presents</b></li><li>a lot of <b>fun</b></li><li>a lot of <b>friends</b></li></ul><div class="h">подходит для всего</div></div>
+</div>
+<div class="ch" style="margin-top:18px"><h3 class="ct" style="font-size:17px">much in ? and − · a lot of in +</h3></div>
+<div class="ctl" id="mmType"><button class="sb on r" type="button" data-v="q">? question</button><button class="sb" type="button" data-v="n">− negative</button><button class="sb" type="button" data-v="p">+ positive</button></div>
+<div class="cap" id="mmCap"></div>
+</div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">3.1</span>Remember</h3></div>
+<div class="rules">
+<div class="rl pine"><h4>is / are</h4><div class="s2">a lot of + noun</div><ul><li>There <b>is</b> a lot of <b>snow / water / money</b>.</li><li>There <b>are</b> a lot of <b>trees / shops / people</b>.</li><li>A lot of people <b>speak</b> English. (not speaks)</li></ul><div class="h">смотрите на слово после «of»</div></div>
+<div class="rl plum"><h4>How much / How many</h4><div class="s2">вопрос «сколько»</div><ul><li><b>How much</b> milk do you want?</li><li><b>How many</b> people are coming?</li><li>‘Do you drink much coffee?’ ‘Yes, <b>a lot</b>.’ (not Yes, much)</li></ul><div class="h">much → неисчисляемое</div></div>
+</div>
+<div class="note"><b>much</b> обычно в вопросах и отрицаниях. В утверждении (+) говорим <b>a lot of</b>: <i>I drink <b>a lot of</b> coffee.</i> (не «I drink much coffee»).</div>
+</div>
+
+<div class="ex" data-ex="3.2" data-sec="3">
+<div class="ch"><h3 class="ct"><span class="n">3.2</span>Write much or many.</h3><span class="pill">Not started</span></div>
+<p class="task">Can you count it? presents 1, 2, 3 → <b>many</b>. snow ≈≈≈ → <b>much</b>.<span class="ru">much — неисчисляемое, many — исчисляемое.</span></p>
+<div class="qs">
+<div class="q example" data-why="food — неисчисляемое"><p class="s"><i class="n">1</i>Did you buy <span class="pk" data-a="much"><button class="on" disabled>much</button><button disabled>many</button></span> food?<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="hotels — можно посчитать"><p class="s"><i class="n">2</i>There aren’t <span class="pk" data-a="many"><button>much</button><button>many</button></span> hotels in this town.</p><div class="fb"></div></div>
+<div class="q" data-why="petrol — жидкость"><p class="s"><i class="n">3</i>We don’t have <span class="pk" data-a="much"><button>much</button><button>many</button></span> petrol. We need to stop and get some.</p><div class="fb"></div></div>
+<div class="q" data-why="people — можно посчитать"><p class="s"><i class="n">4</i>Were there <span class="pk" data-a="many"><button>much</button><button>many</button></span> people on the train?</p><div class="fb"></div></div>
+<div class="q" data-why="students — можно посчитать"><p class="s"><i class="n">5</i>Did <span class="pk" data-a="many"><button>much</button><button>many</button></span> students fail the exam?</p><div class="fb"></div></div>
+<div class="q" data-why="money — неисчисляемое"><p class="s"><i class="n">6</i>Paula doesn’t have <span class="pk" data-a="much"><button>much</button><button>many</button></span> money.</p><div class="fb"></div></div>
+<div class="q" data-why="eat much — немного (еды)"><p class="s"><i class="n">7</i>I wasn’t hungry, so I didn’t eat <span class="pk" data-a="much"><button>much</button><button>many</button></span>.</p><div class="fb"></div></div>
+<div class="q" data-why="years — можно посчитать"><p class="s"><i class="n">8</i>I don’t know where Gary lives these days. I haven’t seen him for <span class="pk" data-a="many"><button>much</button><button>many</button></span> years.</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="3.3" data-sec="3">
+<div class="ch"><h3 class="ct"><span class="n">3.3</span>Write How much or How many.</h3><span class="pill">Not started</span></div>
+<p class="task">Look at the noun after the gap.<span class="ru">Сколько? — How much / How many.</span></p>
+<div class="qs">
+<div class="q" data-why="people → How many"><p class="s"><i class="n">1</i><span class="pk" data-a="How many"><button>How much</button><button>How many</button></span> people are coming to the party?</p><div class="fb"></div></div>
+<div class="q" data-why="milk → How much"><p class="s"><i class="n">2</i><span class="pk" data-a="How much"><button>How much</button><button>How many</button></span> milk do you want in your coffee?</p><div class="fb"></div></div>
+<div class="q" data-why="bread → How much"><p class="s"><i class="n">3</i><span class="pk" data-a="How much"><button>How much</button><button>How many</button></span> bread did you buy?</p><div class="fb"></div></div>
+<div class="q" data-why="players → How many"><p class="s"><i class="n">4</i><span class="pk" data-a="How many"><button>How much</button><button>How many</button></span> players are there in a football team?</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="3.4" data-sec="3">
+<div class="ch"><h3 class="ct"><span class="n">3.4</span>Complete the sentences: much or many + a word.</h3><span class="pill">Not started</span></div>
+<p class="task">Choose much / many <b>and</b> the right word.<span class="ru">Выберите much/many и слово из рамки.</span></p>
+<div class="bank"><b>words</b><span>books</span><span>countries</span><span>luggage</span><span>people</span><span>time</span><span>times</span></div>
+<div class="qs">
+<div class="q example" data-why="books — исчисляемое"><p class="s"><i class="n">1</i>I don’t read very much. I don’t have <span class="pk" data-a="many"><button class="on" disabled>much</button><button disabled>many</button></span> <select class="gp" data-a="books" data-bank="w34" disabled><option selected>books</option></select>.<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="time — неисчисляемое"><p class="s"><i class="n">2</i>Hurry up! We don’t have <span class="pk" data-a="much"><button>much</button><button>many</button></span> <select class="gp" data-a="time" data-bank="w34"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="countries — исчисляемое"><p class="s"><i class="n">3</i>Do you travel a lot? Have you been to <span class="pk" data-a="many"><button>much</button><button>many</button></span> <select class="gp" data-a="countries" data-bank="w34"></select>?</p><div class="fb"></div></div>
+<div class="q" data-why="people — исчисляемое"><p class="s"><i class="n">4</i>Tina hasn’t lived here very long, so she doesn’t know <span class="pk" data-a="many"><button>much</button><button>many</button></span> <select class="gp" data-a="people" data-bank="w34"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="luggage — неисчисляемое"><p class="s"><i class="n">5</i>‘Do you have <span class="pk" data-a="much"><button>much</button><button>many</button></span> <select class="gp" data-a="luggage" data-bank="w34"></select>?’ ‘No, only this bag.’</p><div class="fb"></div></div>
+<div class="q" data-why="many times — много раз"><p class="s"><i class="n">6</i>I know Tokyo well. I’ve been there <span class="pk" data-a="many"><button>much</button><button>many</button></span> <select class="gp" data-a="times" data-bank="w34"></select>.</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="3.5" data-sec="3">
+<div class="ch"><h3 class="ct"><span class="n">3.5</span>Complete the sentences: a lot of + a word.</h3><span class="pill">Not started</span></div>
+<p class="task">“a lot of” is already there — choose the right word.<span class="ru">Выберите слово из рамки.</span></p>
+<div class="bank"><b>words</b><span>accidents</span><span>books</span><span>fun</span><span>interesting things</span><span>traffic</span></div>
+<div class="qs">
+<div class="q example" data-why="reading → books"><p class="s"><i class="n">1</i>I like reading. I have a lot of <select class="gp" data-a="books" data-bank="w35" disabled><option selected>books</option></select>.<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="museum → interesting things"><p class="s"><i class="n">2</i>We enjoyed our visit to the museum. We saw a lot of <select class="gp" data-a="interesting things" data-bank="w35"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="dangerous road → accidents"><p class="s"><i class="n">3</i>This road is very dangerous. There are a lot of <select class="gp" data-a="accidents" data-bank="w35"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="enjoyed → fun"><p class="s"><i class="n">4</i>We enjoyed our holiday. We had a lot of <select class="gp" data-a="fun" data-bank="w35"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="long drive → traffic"><p class="s"><i class="n">5</i>It took me a long time to drive here. There was a lot of <select class="gp" data-a="traffic" data-bank="w35"></select>.</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="3.6" data-sec="3">
+<div class="ch"><h3 class="ct"><span class="n">3.6</span>Is much natural here? Write OK or change it.</h3><span class="pill">Not started</span></div>
+<p class="task">Press <b>OK</b> if the sentence is good. Press <b>change</b> and write the better phrase (a lot of … / a lot).<span class="ru">В утверждении much неестественно — замените на a lot of.</span></p>
+<div class="qs">
+<div class="q example" data-why="question → much is OK"><p class="s"><i class="n">1</i>Do you drink <b>much coffee</b>? <span class="pk" data-a="OK"><button class="on" disabled>OK</button><button disabled>change</button></span><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q example" data-v="change" data-why="positive → a lot of tea"><p class="s"><i class="n">2</i>I drink <b>much tea</b>. <span class="pk" data-a="change"><button disabled>OK</button><button class="on" disabled>change</button></span> → <span class="fix"><input class="gp" data-a="a lot of tea" size="16" value="a lot of tea" readonly></span><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="positive → a lot of snow"><p class="s"><i class="n">3</i>It was a cold winter. We had <b>much snow</b>. <span class="pk" data-a="change"><button>OK</button><button>change</button></span> → <span class="fix"><input class="gp" data-a="a lot of snow" size="16"></span></p><div class="fb"></div></div>
+<div class="q" data-why="negative → much is OK"><p class="s"><i class="n">4</i>There wasn’t <b>much snow</b> last winter. <span class="pk" data-a="OK"><button>OK</button><button>change</button></span><span class="fix"><input class="gp" data-a="a lot of snow" size="16"></span></p><div class="fb"></div></div>
+<div class="q" data-why="positive → a lot of money"><p class="s"><i class="n">5</i>It costs <b>much money</b> to travel around the world. <span class="pk" data-a="change"><button>OK</button><button>change</button></span> → <span class="fix"><input class="gp" data-a="a lot of money" size="16"></span></p><div class="fb"></div></div>
+<div class="q" data-why="negative → much is OK"><p class="s"><i class="n">6</i>We had a cheap holiday. It didn’t cost <b>much</b>. <span class="pk" data-a="OK"><button>OK</button><button>change</button></span><span class="fix"><input class="gp" data-a="a lot" size="16"></span></p><div class="fb"></div></div>
+<div class="q" data-why="question → much is OK"><p class="s"><i class="n">7</i>Do you know <b>much</b> about computers? <span class="pk" data-a="OK"><button>OK</button><button>change</button></span><span class="fix"><input class="gp" data-a="a lot" size="16"></span></p><div class="fb"></div></div>
+<div class="q" data-why="short answer → Yes, a lot."><p class="s"><i class="n">8</i>‘Do you have any luggage?’ ‘Yes, <b>much</b>.’ <span class="pk" data-a="change"><button>OK</button><button>change</button></span> → <span class="fix"><input class="gp" data-a="a lot|Yes, a lot." size="16"></span></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="3.7" data-sec="3">
+<div class="ch"><h3 class="ct"><span class="n">3.7</span>Write sentences about these people. Use much and a lot.</h3><span class="pill">Not started</span></div>
+<p class="task">Write the full sentence: <i>She plays tennis a lot.</i> / <i>He doesn’t go out much.</i><span class="ru">Утверждение → a lot. Отрицание → much.</span></p>
+<div class="qs">
+<div class="q example" data-why="+ → a lot"><p class="s"><i class="n">1</i>James loves films. <span class="vb">go to the cinema</span><br><input class="gp" data-a="He goes to the cinema a lot." size="36" value="He goes to the cinema a lot." readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q example" data-why="− → much"><p class="s"><i class="n">2</i>Nicola thinks TV is boring. <span class="vb">watch TV</span><br><input class="gp" data-a="She doesn't watch TV much.|She does not watch TV much." size="36" value="She doesn’t watch TV much." readonly><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="+ → a lot"><p class="s"><i class="n">3</i>Tina is a good tennis player. <span class="vb">play tennis</span><br><input class="gp" data-a="She plays tennis a lot.|She plays a lot of tennis." size="36"></p><div class="fb"></div></div>
+<div class="q" data-why="− → much"><p class="s"><i class="n">4</i>Mark doesn’t like driving. <span class="vb">use his car</span><br><input class="gp" data-a="He doesn't use his car much.|He does not use his car much." size="36"></p><div class="fb"></div></div>
+<div class="q" data-why="− → much"><p class="s"><i class="n">5</i>Paul spends most of the time at home. <span class="vb">go out</span><br><input class="gp" data-a="He doesn't go out much.|He does not go out much." size="36"></p><div class="fb"></div></div>
+<div class="q" data-why="+ → a lot"><p class="s"><i class="n">6</i>Sue has been all over the world. <span class="vb">travel</span><br><input class="gp" data-a="She travels a lot." size="36"></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+</div></section>
+
+<!-- ═════════ 4 ═════════ -->
+<section class="sec" id="s4"><div class="wrap">
+<div class="sh">
+<svg class="ball" viewBox="0 0 70 82" aria-hidden="true"><rect x="28" y="0" width="14" height="11" rx="3" fill="#F2B544"/><path d="M35 11v6" stroke="#F2B544" stroke-width="3"/><circle cx="35" cy="48" r="30" fill="#3FA98A"/><circle cx="25" cy="37" r="8" fill="#fff" opacity=".4"/><path d="M5 48h60" stroke="#1B6B52" stroke-width="4"/><text x="35" y="58" text-anchor="middle" font-family="Playfair Display,serif" font-weight="900" font-size="26" fill="#fff">4</text></svg>
+<div><span class="lab" style="background:#12321F;color:#7FD8BB">Lesson 4 · немного / никаких</span>
+<h2>some <em>/</em> any</h2>
+<p class="sub"><b>some</b> in positive sentences. <b>any</b> in negatives and questions. But we say <b>some</b> when we offer or ask for something.</p>
+<p class="ru">some — в утверждении; any — в отрицании и вопросе. Но при предложении и просьбе — some!</p>
+<div class="bar"><i data-bar="4" style="background:linear-gradient(90deg,#3FA98A,#7FD8BB)"></i></div></div>
+</div>
+
+<div class="card dk">
+<div class="ch"><h3 class="ct"><span class="n">🎬</span>Cartoon: The elf’s fridge</h3></div>
+<div class="stage">
+<svg class="sc" viewBox="0 0 620 260" role="img" aria-label="A fridge with milk and cookies">
+<rect width="620" height="260" rx="14" fill="#10281F"/><path d="M0 216h620v44H0z" fill="#F4F8FF" opacity=".9"/>
+<rect x="140" y="38" width="210" height="180" rx="12" fill="#EAF6FC" stroke="#22688A" stroke-width="4"/>
+<rect x="152" y="50" width="186" height="156" rx="9" fill="#FFFDF7"/>
+<rect id="s4glow" x="152" y="50" width="186" height="156" rx="9" fill="#F2B544" opacity=".14" style="transition:opacity .5s"/>
+<rect x="152" y="128" width="186" height="5" fill="#CBE6F3"/>
+<path d="M140 38l-48 20v152l48 8z" fill="#7FC8E8" stroke="#22688A" stroke-width="4" stroke-linejoin="round"/><circle cx="106" cy="132" r="5" fill="#22688A"/>
+<g id="s4milk" style="transition:opacity .5s"><rect x="178" y="66" width="40" height="54" rx="5" fill="#fff" stroke="#C6D6EC" stroke-width="2.5"/><path d="M178 82h40v38h-40z" fill="#EAF6FC"/><rect x="190" y="56" width="16" height="11" rx="3" fill="#7FC8E8"/><text x="198" y="106" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#22688A">MILK</text></g>
+<g id="s4cookies" style="transition:opacity .5s"><ellipse cx="288" cy="114" rx="40" ry="9" fill="#EAF6FC" stroke="#C6D6EC" stroke-width="2"/><circle cx="272" cy="104" r="11" fill="#D9A05B"/><circle cx="296" cy="102" r="11" fill="#D9A05B"/><circle cx="284" cy="90" r="11" fill="#D9A05B"/><circle cx="269" cy="101" r="2" fill="#7A4A2A"/><circle cx="293" cy="99" r="2" fill="#7A4A2A"/><circle cx="281" cy="87" r="2" fill="#7A4A2A"/></g>
+<g id="s4cross" opacity="0" style="transition:opacity .4s"><path d="M166 60l160 140M326 60L166 200" stroke="#E0526B" stroke-width="7" stroke-linecap="round" opacity=".8"/></g>
+<g id="s4q" opacity="0" style="transition:opacity .4s" font-family="Playfair Display,serif" font-weight="900" font-size="38" fill="#F2B544"><text x="182" y="100">?</text><text x="278" y="164">?</text><text x="228" y="132">?</text></g>
+<g id="s4elf" opacity="0" style="transition:opacity .5s,transform .6s cubic-bezier(.3,1.2,.4,1)">
+<path d="M448 216v-52c0-13 8-21 20-21s20 8 20 21v52z" fill="#3FA98A"/><circle cx="468" cy="132" r="18" fill="#F7DFCB"/><path d="M450 128l18-28 18 28z" fill="#E0526B"/><circle cx="468" cy="98" r="5" fill="#fff"/><circle cx="461" cy="132" r="2.2" fill="#14203C"/><circle cx="475" cy="132" r="2.2" fill="#14203C"/><path d="M460 142q8 6 16 0" stroke="#A8324A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<rect x="414" y="166" width="32" height="24" rx="4" fill="#fff" stroke="#C6D6EC" stroke-width="2.5"/><path d="M446 172h9v11h-9z" fill="none" stroke="#C6D6EC" stroke-width="2.5"/><rect x="418" y="172" width="24" height="12" rx="2" fill="#EAF6FC"/></g>
+</svg>
+<div class="ctl" id="c4-chips"></div>
+<div class="ctl"><button class="btn sm pine" type="button" data-play="c4">▶ Play</button><button class="say" type="button" data-say="c4">🔊 listen</button></div>
+<div class="cap" id="c4-cap"></div>
+</div></div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">4.1</span>Four simple rules</h3></div>
+<div class="rules">
+<div class="rl pine"><h4>some · +</h4><div class="s2">positive sentences</div><ul><li>I’m going to buy <b>some</b> clothes.</li><li>There’s <b>some</b> milk in the fridge.</li><li>We made <b>some</b> mistakes.</li></ul><div class="h">утверждение → some</div></div>
+<div class="rl holly"><h4>any · −</h4><div class="s2">negative sentences</div><ul><li>I’m <b>not</b> going to buy <b>any</b> clothes.</li><li>There <b>isn’t any</b> milk in the fridge.</li><li>We <b>didn’t</b> make <b>any</b> mistakes.</li></ul><div class="h">отрицание → any</div></div>
+<div class="rl ice"><h4>any · ?</h4><div class="s2">most questions</div><ul><li>Is there <b>any</b> milk in the fridge?</li><li>Does he have <b>any</b> friends?</li><li>Do you need <b>any</b> help?</li></ul><div class="h">обычный вопрос → any</div></div>
+<div class="rl gold"><h4>some · 🎁🙋</h4><div class="s2">offers &amp; requests</div><ul><li>Would you like <b>some</b> coffee?</li><li>Can I have <b>some</b> soup, please?</li><li>Can you lend me <b>some</b> money?</li></ul><div class="h">предлагаем / просим → some</div></div>
+</div>
+<div class="note"><b>Would you like …?</b> — предлагаем. <b>Can I have …?</b> / <b>Can you lend me …?</b> — просим. В обоих случаях <b>some</b>, не any!</div>
+</div>
+
+<div class="ex" data-ex="4.2" data-sec="4">
+<div class="ch"><h3 class="ct"><span class="n">4.2</span>Write some or any.</h3><span class="pill">Not started</span></div>
+<p class="task">+ → some · − / ? → any · offer &amp; request → some.<span class="ru">Смотрите на тип предложения.</span></p>
+<div class="qs">
+<div class="q example" data-why="+ → some · − → any"><p class="s"><i class="n">1</i>I bought <span class="pk" data-a="some"><button class="on" disabled>some</button><button disabled>any</button></span> cheese, but I didn’t buy <span class="pk" data-a="any"><button disabled>some</button><button class="on" disabled>any</button></span> bread.<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="positive → some"><p class="s"><i class="n">2</i>In the middle of the room there was a table and <span class="pk" data-a="some"><button>some</button><button>any</button></span> chairs.</p><div class="fb"></div></div>
+<div class="q" data-why="negative → any"><p class="s"><i class="n">3</i>There aren’t <span class="pk" data-a="any"><button>some</button><button>any</button></span> shops in this part of town.</p><div class="fb"></div></div>
+<div class="q" data-why="negative → any"><p class="s"><i class="n">4</i>Gary and Alice don’t have <span class="pk" data-a="any"><button>some</button><button>any</button></span> children.</p><div class="fb"></div></div>
+<div class="q" data-why="question → any"><p class="s"><i class="n">5</i>Do you have <span class="pk" data-a="any"><button>some</button><button>any</button></span> brothers or sisters?</p><div class="fb"></div></div>
+<div class="q" data-why="positive → some"><p class="s"><i class="n">6</i>There are <span class="pk" data-a="some"><button>some</button><button>any</button></span> beautiful flowers in the garden.</p><div class="fb"></div></div>
+<div class="q" data-why="question → any"><p class="s"><i class="n">7</i>Do you know <span class="pk" data-a="any"><button>some</button><button>any</button></span> good hotels in London?</p><div class="fb"></div></div>
+<div class="q" data-why="offer 🎁 → some"><p class="s"><i class="n">8</i>‘Would you like <span class="pk" data-a="some"><button>some</button><button>any</button></span> tea?’ ‘Yes, please.’</p><div class="fb"></div></div>
+<div class="q" data-why="positive → some"><p class="s"><i class="n">9</i>When we were on holiday, we visited <span class="pk" data-a="some"><button>some</button><button>any</button></span> interesting places.</p><div class="fb"></div></div>
+<div class="q" data-why="negative → any"><p class="s"><i class="n">10</i>Don’t buy <span class="pk" data-a="any"><button>some</button><button>any</button></span> rice. We don’t need <span class="pk" data-a="any"><button>some</button><button>any</button></span>.</p><div class="fb"></div></div>
+<div class="q" data-why="+ → some · − → any"><p class="s"><i class="n">11</i>I went out to buy <span class="pk" data-a="some"><button>some</button><button>any</button></span> bananas, but they didn’t have <span class="pk" data-a="any"><button>some</button><button>any</button></span> in the shop.</p><div class="fb"></div></div>
+<div class="q" data-why="request 🙋 → some"><p class="s"><i class="n">12</i>I’m thirsty. Can I have <span class="pk" data-a="some"><button>some</button><button>any</button></span> water, please?</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="4.3" data-sec="4">
+<div class="ch"><h3 class="ct"><span class="n">4.3</span>Complete the sentences: some or any + a word.</h3><span class="pill">Not started</span></div>
+<p class="task">Choose some / any <b>and</b> the right word.<span class="ru">Выберите some/any и слово из рамки.</span></p>
+<div class="bank"><b>words</b><span>air</span><span>cheese</span><span>help</span><span>milk</span><span>questions</span><span>batteries</span><span>friends</span><span>languages</span><span>pictures</span><span>shampoo</span></div>
+<div class="qs">
+<div class="q example" data-why="question → any"><p class="s"><i class="n">1</i>I want to wash my hair. Is there <span class="pk" data-a="any"><button disabled>some</button><button class="on" disabled>any</button></span> <select class="gp" data-a="shampoo" data-bank="w43" disabled><option selected>shampoo</option></select>?<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="positive → some"><p class="s"><i class="n">2</i>The police want to talk to you. They want to ask you <span class="pk" data-a="some"><button>some</button><button>any</button></span> <select class="gp" data-a="questions" data-bank="w43"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="negative → any"><p class="s"><i class="n">3</i>I had my camera, but I didn’t take <span class="pk" data-a="any"><button>some</button><button>any</button></span> <select class="gp" data-a="pictures" data-bank="w43"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="question → any"><p class="s"><i class="n">4</i>Do you speak <span class="pk" data-a="any"><button>some</button><button>any</button></span> foreign <select class="gp" data-a="languages" data-bank="w43"></select>?</p><div class="fb"></div></div>
+<div class="q" data-why="positive → some"><p class="s"><i class="n">5</i>Yesterday evening I went to a restaurant with <span class="pk" data-a="some"><button>some</button><button>any</button></span> <select class="gp" data-a="friends" data-bank="w43"></select> of mine.</p><div class="fb"></div></div>
+<div class="q" data-why="request → some"><p class="s"><i class="n">6</i>Can I have <span class="pk" data-a="some"><button>some</button><button>any</button></span> <select class="gp" data-a="milk" data-bank="w43"></select> in my coffee, please?</p><div class="fb"></div></div>
+<div class="q" data-why="negative → any"><p class="s"><i class="n">7</i>The radio isn’t working. There aren’t <span class="pk" data-a="any"><button>some</button><button>any</button></span> <select class="gp" data-a="batteries" data-bank="w43"></select> in it.</p><div class="fb"></div></div>
+<div class="q" data-why="positive → some"><p class="s"><i class="n">8</i>It’s hot in this office. I’m going out for <span class="pk" data-a="some"><button>some</button><button>any</button></span> fresh <select class="gp" data-a="air" data-bank="w43"></select>.</p><div class="fb"></div></div>
+<div class="q" data-why="offer → some"><p class="s"><i class="n">9</i>A: Would you like <span class="pk" data-a="some"><button>some</button><button>any</button></span> <select class="gp" data-a="cheese" data-bank="w43"></select>? B: No, thank you. I’ve had enough to eat.</p><div class="fb"></div></div>
+<div class="q" data-why="negative → any"><p class="s"><i class="n">10</i>I can do this job alone. I don’t need <span class="pk" data-a="any"><button>some</button><button>any</button></span> <select class="gp" data-a="help" data-bank="w43"></select>.</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="4.4" data-sec="4">
+<div class="ch"><h3 class="ct"><span class="n">4.4</span>Complete the sentences. Use some or any.</h3><span class="pill">Not started</span></div>
+<p class="task">Use the words in brackets. Don’t forget the verb!<span class="ru">Закончите реплику: I took some / I didn’t buy any …</span></p>
+<div class="qs">
+<div class="q example" data-why="+ → some"><p class="s"><i class="n">1</i>Kate didn’t take any pictures, but <input class="gp" data-a="I took some." size="20" value="I took some." readonly>. <span class="vb">I / take</span><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q example" data-why="− → any"><p class="s"><i class="n">2</i>‘Where’s your luggage?’ ‘<input class="gp" data-a="I don't have any.|I do not have any." size="20" value="I don’t have any." readonly>’ <span class="vb">I / not / have</span><span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="+ → some"><p class="s"><i class="n">3</i>‘Do you need any money?’ ‘No, thank you. <input class="gp" data-a="I have some." size="20">’ <span class="vb">I / have</span></p><div class="fb"></div></div>
+<div class="q" data-why="− → any"><p class="s"><i class="n">4</i>‘Can you lend me some money?’ ‘I’m sorry, but <input class="gp" data-a="I don't have any.|I do not have any." size="20">’ <span class="vb">I / not / have</span></p><div class="fb"></div></div>
+<div class="q" data-why="− → any"><p class="s"><i class="n">5</i>The tomatoes in the shop didn’t look very good, so <input class="gp" data-a="I didn't buy any.|I did not buy any." size="20">. <span class="vb">I / not / buy</span></p><div class="fb"></div></div>
+<div class="q" data-why="+ → some"><p class="s"><i class="n">6</i>There were some nice oranges in the shop, so <input class="gp" data-a="I bought some." size="20">. <span class="vb">I / buy</span></p><div class="fb"></div></div>
+<div class="q" data-why="− → any"><p class="s"><i class="n">7</i>‘How much coffee did you drink yesterday?’ ‘<input class="gp" data-a="I didn't drink any.|I did not drink any." size="20">’ <span class="vb">I / not / drink</span></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+</div></section>
+
+<!-- ═════════ 5 ═════════ -->
+<section class="sec" id="s5"><div class="wrap">
+<div class="sh">
+<svg class="ball" viewBox="0 0 70 82" aria-hidden="true"><rect x="28" y="0" width="14" height="11" rx="3" fill="#3FA98A"/><path d="M35 11v6" stroke="#3FA98A" stroke-width="3"/><circle cx="35" cy="48" r="30" fill="#B08CE8"/><circle cx="25" cy="37" r="8" fill="#fff" opacity=".45"/><path d="M5 48h60" stroke="#6F4FB0" stroke-width="4"/><text x="35" y="58" text-anchor="middle" font-family="Playfair Display,serif" font-weight="900" font-size="26" fill="#fff">5</text></svg>
+<div><span class="lab" style="background:#2A1F45;color:#D3BEF5">Lesson 5 · артикли</span>
+<h2>a <em>/</em> an</h2>
+<p class="sub"><b>a</b> or <b>an</b> = one thing or person. We choose by <b>sound</b>: <b>an</b> before a/e/i/o/u sound, <b>a</b> before a consonant sound.</p>
+<p class="ru">Выбираем по ЗВУКУ, а не по букве: an hour (h не читается), a university (звук «й»).</p>
+<div class="bar"><i data-bar="5" style="background:linear-gradient(90deg,#B08CE8,#D3BEF5)"></i></div></div>
+</div>
+
+<div class="card dk">
+<div class="ch"><h3 class="ct"><span class="n">🎬</span>Cartoon: The a/an snow machine</h3></div>
+<div class="stage">
+<svg class="sc" viewBox="0 0 620 260" role="img" aria-label="A machine that chooses a or an">
+<rect width="620" height="260" rx="14" fill="#1A1436"/><circle cx="64" cy="50" r="18" fill="#FFF6DC" opacity=".8"/>
+<rect x="26" y="188" width="568" height="18" rx="9" fill="#2A1F45" stroke="#4A3B72" stroke-width="2"/>
+<g fill="#4A3B72"><rect x="34" y="192" width="18" height="10" rx="4"/><rect x="70" y="192" width="18" height="10" rx="4"/><rect x="106" y="192" width="18" height="10" rx="4"/><rect x="142" y="192" width="18" height="10" rx="4"/><rect x="178" y="192" width="18" height="10" rx="4"/><rect x="214" y="192" width="18" height="10" rx="4"/><rect x="250" y="192" width="18" height="10" rx="4"/><rect x="286" y="192" width="18" height="10" rx="4"/><rect x="322" y="192" width="18" height="10" rx="4"/><rect x="358" y="192" width="18" height="10" rx="4"/><rect x="394" y="192" width="18" height="10" rx="4"/><rect x="430" y="192" width="18" height="10" rx="4"/><rect x="466" y="192" width="18" height="10" rx="4"/><rect x="502" y="192" width="18" height="10" rx="4"/><rect x="538" y="192" width="18" height="10" rx="4"/></g>
+<path d="M250 188v-80q0-34 56-34t56 34v80" fill="none" stroke="#B08CE8" stroke-width="8" stroke-linecap="round"/>
+<circle id="s5lamp" cx="306" cy="66" r="13" fill="#4A3B72" style="transition:fill .4s"/>
+<text x="306" y="228" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#8FA3C6">SOUND GATE</text>
+<g id="s5stamp" style="transition:transform .35s cubic-bezier(.3,1.6,.4,1)"><rect x="274" y="14" width="64" height="32" rx="7" fill="#F2B544" stroke="#8A5F14" stroke-width="3"/><text id="s5stampTxt" x="306" y="38" text-anchor="middle" font-family="Playfair Display,serif" font-weight="900" font-size="21" fill="#4A3208">a</text></g>
+<g id="s5token" style="transition:transform .7s cubic-bezier(.4,0,.2,1)"><rect x="-70" y="-22" width="140" height="40" rx="11" fill="#FFFDF7" stroke="#C6D6EC" stroke-width="3"/><text id="s5word" x="0" y="5" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="#14203C">apple</text></g>
+<text id="s5result" x="540" y="150" text-anchor="middle" font-family="Playfair Display,serif" font-weight="700" font-size="19" fill="#7FD8BB" opacity="0" style="transition:opacity .4s">an apple</text>
+<text x="540" y="228" text-anchor="middle" font-family="Caveat,cursive" font-size="20" fill="#7FD8BB">ready ✓</text>
+</svg>
+<div class="ctl" id="c5-chips"></div>
+<div class="ctl"><button class="btn sm plum" type="button" data-play="c5">▶ Play all</button><button class="say" type="button" data-say="c5">🔊 listen</button></div>
+<div class="cap" id="c5-cap"></div>
+</div></div>
+
+<div class="card">
+<div class="ch"><h3 class="ct"><span class="n">5.1</span>a / an — the rules</h3></div>
+<div class="rules r3">
+<div class="rl ice"><h4>a …</h4><div class="s2">= one thing or person</div><ul><li>Rachel works in <b>a bank</b>. (not in bank)</li><li>Can I ask <b>a question</b>?</li><li>There’s <b>a woman</b> at the bus stop.</li><li>He’s got <b>a camera</b>.</li></ul><div class="h">один предмет / человек</div></div>
+<div class="rl gold"><h4>an + a/e/i/o/u</h4><div class="s2">vowel SOUND</div><ul><li>Do you want <b>an apple</b> or <b>a banana</b>?</li><li>I’m going to buy a hat and <b>an umbrella</b>.</li><li>There was <b>an interesting</b> programme on TV.</li></ul><div class="h">звук гласный → an</div></div>
+<div class="rl plum"><h4>Be careful!</h4><div class="s2">listen, don’t look</div><ul><li><b>an hour</b> — h is not pronounced</li><li><b>an honest</b> man — h is silent</li><li><b>a university</b> — sounds like <i>yuniversity</i></li><li><b>a European</b> country — sounds like <i>yuropean</i></li></ul><div class="h">слушаем звук, а не букву</div></div>
+</div>
+</div>
+
+<div class="ex" data-ex="5.2" data-sec="5">
+<div class="ch"><h3 class="ct"><span class="n">5.2</span>Write a or an.</h3><span class="pill">Not started</span></div>
+<p class="task">an + vowel sound (a, e, i, o, u) · a + consonant sound.<span class="ru">Слушаем первый звук!</span></p>
+<div class="qs">
+<div class="q example" data-why="old → гласный звук"><p class="s"><i class="n">1</i><span class="pk" data-a="an"><button disabled>a</button><button class="on" disabled>an</button></span> old book<span class="etag">example</span></p><div class="fb"></div></div>
+<div class="q" data-why="w — consonant"><p class="s"><i class="n">2</i><span class="pk" data-a="a"><button>a</button><button>an</button></span> window</p><div class="fb"></div></div>
+<div class="q" data-why="h is pronounced here"><p class="s"><i class="n">3</i><span class="pk" data-a="a"><button>a</button><button>an</button></span> horse</p><div class="fb"></div></div>
+<div class="q" data-why="a — vowel"><p class="s"><i class="n">4</i><span class="pk" data-a="an"><button>a</button><button>an</button></span> airport</p><div class="fb"></div></div>
+<div class="q" data-why="new starts with /n/"><p class="s"><i class="n">5</i><span class="pk" data-a="a"><button>a</button><button>an</button></span> new airport</p><div class="fb"></div></div>
+<div class="q" data-why="o — vowel"><p class="s"><i class="n">6</i><span class="pk" data-a="an"><button>a</button><button>an</button></span> organisation</p><div class="fb"></div></div>
+<div class="q" data-why="sounds like yuniversity"><p class="s"><i class="n">7</i><span class="pk" data-a="a"><button>a</button><button>an</button></span> university</p><div class="fb"></div></div>
+<div class="q" data-why="h is silent → vowel sound"><p class="s"><i class="n">8</i><span class="pk" data-a="an"><button>a</button><button>an</button></span> hour</p><div class="fb"></div></div>
+<div class="q" data-why="e — vowel"><p class="s"><i class="n">9</i><span class="pk" data-a="an"><button>a</button><button>an</button></span> economic problem</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="5.3" data-sec="5">
+<div class="ch"><h3 class="ct"><span class="n">5.3</span>Complete the sentences with a or an.</h3><span class="pill">Not started</span></div>
+<p class="task">a / an = one thing or person. Listen to the first sound of the next word.<span class="ru">a / an = один предмет или человек.</span></p>
+<div class="qs">
+<div class="q" data-why="b — consonant"><p class="s"><i class="n">1</i>Rachel works in <span class="pk" data-a="a"><button>a</button><button>an</button></span> bank.</p><div class="fb"></div></div>
+<div class="q" data-why="qu = /kw/ consonant"><p class="s"><i class="n">2</i>Can I ask <span class="pk" data-a="a"><button>a</button><button>an</button></span> question?</p><div class="fb"></div></div>
+<div class="q" data-why="w — consonant"><p class="s"><i class="n">3</i>There’s <span class="pk" data-a="a"><button>a</button><button>an</button></span> woman at the bus stop.</p><div class="fb"></div></div>
+<div class="q" data-why="apple → an · banana → a"><p class="s"><i class="n">4</i>Do you want <span class="pk" data-a="an"><button>a</button><button>an</button></span> apple or <span class="pk" data-a="a"><button>a</button><button>an</button></span> banana?</p><div class="fb"></div></div>
+<div class="q" data-why="hat → a · umbrella → an"><p class="s"><i class="n">5</i>I’m going to buy <span class="pk" data-a="a"><button>a</button><button>an</button></span> hat and <span class="pk" data-a="an"><button>a</button><button>an</button></span> umbrella.</p><div class="fb"></div></div>
+<div class="q" data-why="interesting → гласный звук"><p class="s"><i class="n">6</i>There was <span class="pk" data-a="an"><button>a</button><button>an</button></span> interesting programme on TV last night.</p><div class="fb"></div></div>
+<div class="q" data-why="c = /k/ consonant"><p class="s"><i class="n">7</i>He’s got <span class="pk" data-a="a"><button>a</button><button>an</button></span> camera.</p><div class="fb"></div></div>
+<div class="q" data-why="t — consonant"><p class="s"><i class="n">8</i>She’s waiting for <span class="pk" data-a="a"><button>a</button><button>an</button></span> taxi.</p><div class="fb"></div></div>
+<div class="q" data-why="b — consonant"><p class="s"><i class="n">9</i>It’s <span class="pk" data-a="a"><button>a</button><button>an</button></span> beautiful day.</p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="ex" data-ex="5.4" data-sec="5">
+<div class="ch"><h3 class="ct"><span class="n">5.4</span>Sort the words: a or an.</h3><span class="pill">Not started</span></div>
+<p class="task">Choose <b>a</b> or <b>an</b> for every word.<span class="ru">Выберите a или an для каждого слова.</span></p>
+<div class="qs">
+<div class="q" data-why="b — consonant"><p class="s"><i class="n">1</i>banana <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="a — vowel"><p class="s"><i class="n">2</i>apple <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="h — consonant"><p class="s"><i class="n">3</i>hat <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="u — vowel"><p class="s"><i class="n">4</i>umbrella <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="sounds like yuniversity"><p class="s"><i class="n">5</i>university <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="h is silent"><p class="s"><i class="n">6</i>hour <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="sounds like yuropean"><p class="s"><i class="n">7</i>European city <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="i — vowel"><p class="s"><i class="n">8</i>interesting programme <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="b — consonant"><p class="s"><i class="n">9</i>bank <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="o — vowel"><p class="s"><i class="n">10</i>orange <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="qu = /kw/"><p class="s"><i class="n">11</i>question <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="e — vowel"><p class="s"><i class="n">12</i>elf <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="c = /k/"><p class="s"><i class="n">13</i>camera <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="i — vowel"><p class="s"><i class="n">14</i>ice rink <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="t — consonant"><p class="s"><i class="n">15</i>taxi <span class="pk" data-a="a"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+<div class="q" data-why="o — vowel"><p class="s"><i class="n">16</i>old book <span class="pk" data-a="an"><button>a</button><button>an</button></span></p><div class="fb"></div></div>
+</div>
+<div class="ef"><button class="btn pine sm" data-act="check">✓ Check</button><button class="btn gold sm" data-act="reveal">👁 Answers</button><button class="btn ghost sm" data-act="reset">↺ Reset</button><span class="score"></span></div>
+</div>
+
+<div class="fin" id="finish">
+<h3 id="finTitle">🎄 Your winter progress</h3>
+<p id="finText">Finish all the exercises and the tree lights up for you. Ответы сохраняются в браузере автоматически.</p>
+<div class="bb"><i id="finBar"></i></div>
+<div class="row" style="justify-content:center"><button class="btn gold" type="button" id="expBtn">⬇ Download my answers</button><button class="btn ice" type="button" id="printBtn">🖨 Print</button><button class="btn holly" type="button" id="resetBtn">↺ Reset everything</button></div>
+</div>
+</div></section>
+
+<footer><div class="fi">
+<div><h5>Winter Grammar · A1</h5><p>Grammar reference: <i>Essential Grammar in Use</i> (R. Murphy) — am/is/are, was/were, W-questions, much/many, some/any, a/an. All pictures, cartoons and design on this page are original.</p><p class="h">С Новым годом! Учись тепло ❄</p></div>
+<div><h5>How to use</h5><p>1 · Watch the cartoon. 2 · Read the rules. 3 · Do the exercises and press <b>Check</b>.<br>👁 = answers · 🔊 = listen · ❄ = snow · 🔔 = sound.</p></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="dr" id="drawer" aria-label="Rules">
+<div class="dr-h"><h3>📖 All rules</h3><p>Все правила на одной странице</p><input type="text" id="csSearch" placeholder="Search: was, many, hour…" autocomplete="off"><button class="dr-x" type="button" id="drX" aria-label="Close">✕</button></div>
+<div class="dr-b" id="csBody"></div>
+</aside>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="flakes" id="flakes"></div>
+<div class="modal" id="modal"><div class="mx"><h4>Reset everything?</h4><p>All your answers and progress will be cleared. This cannot be undone.</p><div class="row"><button class="btn holly" type="button" id="mYes">Yes, reset</button><button class="btn ghost" type="button" id="mNo">Cancel</button></div></div></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s);};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+var KEY="winter-grammar-a1-v3";
+var RM=false; try{RM=window.matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
+function nz(s){return String(s==null?"":s).toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").replace(/^ | $/g,"");}
+var S={v:{},checked:{},rev:{},sound:true,snow:true};
+try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==="object"){S.v=p.v||{};S.checked=p.checked||{};S.rev=p.rev||{};S.sound=p.sound!==false;S.snow=p.snow!==false;}}}catch(e){}
+var saveT=null;
+function save(){clearTimeout(saveT);saveT=setTimeout(function(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}},250);}
+
+/* ---------- sound ---------- */
+var AC=null;
+function ac(){if(!S.sound)return null;try{if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;AC=new C();}if(AC.state==="suspended")AC.resume();return AC;}catch(e){return null;}}
+function bell(f,d,dur,vol,type){var c=ac();if(!c)return;try{
+var o=c.createOscillator(),g=c.createGain(),o2=c.createOscillator(),g2=c.createGain(),t=c.currentTime+d;
+o.type=type||"sine";o.frequency.setValueAtTime(f,t);o2.type="triangle";o2.frequency.setValueAtTime(f*2.01,t);
+g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+g2.gain.setValueAtTime(0,t);g2.gain.linearRampToValueAtTime(vol*.3,t+.01);g2.gain.exponentialRampToValueAtTime(.0001,t+dur*.6);
+o.connect(g);g.connect(c.destination);o2.connect(g2);g2.connect(c.destination);
+o.start(t);o.stop(t+dur+.05);o2.start(t);o2.stop(t+dur+.05);}catch(e){}}
+function sfx(k){if(!S.sound)return;
+if(k==="tap")bell(880,0,.16,.045);
+else if(k==="tick")bell(660,0,.1,.035);
+else if(k==="ok"){bell(784,0,.22,.06);bell(1047,.09,.3,.05);}
+else if(k==="bad"){bell(196,0,.22,.05,"triangle");bell(147,.1,.26,.04,"triangle");}
+else if(k==="win"){[523,659,784,1047,1319].forEach(function(f,i){bell(f,i*.1,.45,.055);});}
+else if(k==="pop")bell(1200,0,.09,.03);}
+var canSpeak=("speechSynthesis" in window);
+function speak(t){if(!canSpeak||!S.sound)return;try{window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=.82;
+var vs=window.speechSynthesis.getVoices(),v=null,i;for(i=0;i<vs.length;i++){if(/en[-_]GB/i.test(vs[i].lang)){v=vs[i];break;}}
+if(!v){for(i=0;i<vs.length;i++){if(/^en/i.test(vs[i].lang)){v=vs[i];break;}}}
+if(v)u.voice=v;window.speechSynthesis.speak(u);}catch(e){}}
+function toast(m,k){var t=document.createElement("div");t.className="toast "+(k||"");t.textContent=m;$("#toasts").appendChild(t);
+setTimeout(function(){t.className+=" out";setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t);},320);},2600);}
+function burst(node){if(RM||!node)return;var r=node.getBoundingClientRect(),gl=["❄","✦","🎁","⭐","❅","✧"],cols=["#7FC8E8","#F2B544","#E0526B","#7FD8BB","#B08CE8","#fff"],i;
+for(i=0;i<22;i++){var d=document.createElement("div");d.className="fl";d.textContent=gl[i%gl.length];
+d.style.left=(r.left+r.width/2)+"px";d.style.top=(r.top+r.height/2)+"px";d.style.color=cols[i%6];
+d.style.setProperty("--dx",(Math.random()*320-160)+"px");d.style.setProperty("--dy",(Math.random()*-240-70)+"px");
+d.style.setProperty("--rot",(Math.random()*700-350)+"deg");$("#flakes").appendChild(d);
+(function(el){setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},1600);})(d);}}
+
+/* ---------- snow ---------- */
+(function(){try{
+var cv=$("#snow"),ctx=cv.getContext("2d");if(!ctx)return;
+var W=0,H=0,fl=[],raf=0,run=false;
+function size(){var D=Math.min(window.devicePixelRatio||1,2);W=window.innerWidth;H=window.innerHeight;
+cv.width=W*D;cv.height=H*D;cv.style.width=W+"px";cv.style.height=H+"px";ctx.setTransform(D,0,0,D,0,0);
+var n=Math.max(35,Math.min(110,Math.round(W/13))),i;fl=[];
+for(i=0;i<n;i++)fl.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.4,s:.25+Math.random()*.7,d:Math.random()*6.28,w:.3+Math.random()*.7});}
+function draw(){ctx.clearRect(0,0,W,H);ctx.fillStyle="#fff";for(var i=0;i<fl.length;i++){var f=fl[i];ctx.globalAlpha=.28+f.r/5;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fill();}ctx.globalAlpha=1;}
+function loop(){if(!run)return;for(var i=0;i<fl.length;i++){var f=fl[i];f.y+=f.s;f.d+=.012;f.x+=Math.sin(f.d)*f.w*.5;if(f.y>H+6){f.y=-6;f.x=Math.random()*W;}if(f.x>W+6)f.x=-6;if(f.x<-6)f.x=W+6;}draw();raf=requestAnimationFrame(loop);}
+function start(){if(run)return;run=true;raf=requestAnimationFrame(loop);}
+function stop(){run=false;cancelAnimationFrame(raf);}
+size();draw();if(!RM&&S.snow)start();
+window.addEventListener("resize",function(){size();draw();});
+document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else if(S.snow&&!RM)start();});
+window.__snow={on:function(){cv.style.display="";if(!RM)start();},off:function(){stop();ctx.clearRect(0,0,W,H);}};
+}catch(e){}})();
+
+/* ---------- garland, tree, ribbon ---------- */
+try{
+var cols=["#F2B544","#E0526B","#7FC8E8","#7FD8BB","#B08CE8","#FF8A5B"],h='<path d="M0 6 Q150 42 300 18 T600 10" fill="none" stroke="#2B4272" stroke-width="3"/>',i;
+for(i=0;i<14;i++){var x=18+i*42,y=22+Math.sin(i/1.9)*12;
+h+='<g class="bulb" data-i="'+i+'" style="animation-delay:'+(i*.17)+'s"><line x1="'+x+'" y1="'+(y-9)+'" x2="'+x+'" y2="'+y+'" stroke="#2B4272" stroke-width="2"/><ellipse cx="'+x+'" cy="'+(y+7)+'" rx="7" ry="9" fill="'+cols[i%6]+'"/><ellipse cx="'+(x-2)+'" cy="'+(y+4)+'" rx="2" ry="3" fill="#fff" opacity=".55"/></g>';}
+$("#garland").innerHTML=h;
+$$("#garland .bulb").forEach(function(b){b.addEventListener("click",function(){bell(523+(+b.getAttribute("data-i"))*46,0,.4,.06);
+if(b.animate)b.animate([{transform:"scale(1)"},{transform:"scale(1.5)"},{transform:"scale(1)"}],{duration:420,easing:"ease-out"});});});
+var pts=[[200,90],[178,124],[224,132],[156,166],[200,158],[242,172],[134,208],[178,200],[226,210],[266,214],[116,252],[162,246],[204,256],[246,248],[286,256]],t="";
+pts.forEach(function(p,k){t+='<circle class="tl" cx="'+p[0]+'" cy="'+p[1]+'" r="6" fill="'+cols[k%6]+'" style="animation-delay:'+(k*.21)+'s"/>';});
+$("#treeLights").innerHTML=t;
+var w=["am / is / are","was / were","Where?","What?","Who?","How?","Why?","much","many","a lot of","some","any","a","an"],rh="<span>"+w.map(function(x){return x+"<i>❄</i>";}).join("")+"</span>";
+$("#rib").innerHTML=rh+rh;
+}catch(e){}
+
+/* ---------- banks ---------- */
+var BANKS={
+places:["in bed","at the cinema","at the station","at a restaurant","on the beach","at home","at school"],
+b23:["London.","No, I’m not.","Yes, you are.","My sister.","Black.","No, it’s black.","In your bag.","No, she’s American.","Very well."],
+w34:["books","countries","luggage","people","time","times"],
+w35:["accidents","books","fun","interesting things","traffic"],
+w43:["air","cheese","help","milk","questions","batteries","friends","languages","pictures","shampoo"]
+};
+try{
+$$("select[data-bank]").forEach(function(sel){
+var b=BANKS[sel.getAttribute("data-bank")];if(!b)return;
+var keep=sel.value,dis=sel.disabled,html='<option value="">— choose —</option>';
+b.forEach(function(o){html+='<option value="'+o.replace(/"/g,"&quot;")+'">'+o+"</option>";});
+sel.innerHTML=html;sel.disabled=dis;
+if(dis){sel.value=sel.getAttribute("data-a");}else if(keep){sel.value=keep;}
+});
+}catch(e){}
+
+/* ---------- exercise engine ---------- */
+function ctrls(q){return $$("[data-a],[data-free]",q);}
+function isPk(c){return c.classList.contains("pk");}
+function getVal(c){return isPk(c)?(c.getAttribute("data-v")||""):(c.value||"");}
+function firstAns(c){var a=c.getAttribute("data-a");return a?a.split("|")[0]:"";}
+function hidden(c,q){return !!c.parentNode.closest(".fix")&&q.getAttribute("data-v")!=="change";}
+function good(c,val){
+if(c.hasAttribute("data-free")){try{return new RegExp(c.getAttribute("data-free")).test(nz(val));}catch(e){return nz(val).length>3;}}
+var a=(c.getAttribute("data-a")||"").split("|"),v=nz(val),i;
+if(!v)return false;
+for(i=0;i<a.length;i++){if(nz(a[i])===v)return true;}
+return false;}
+function setPk(c,val){c.setAttribute("data-v",val);$$("button",c).forEach(function(b){b.classList.toggle("on",nz(b.textContent)===nz(val));});}
+function eachEx(fn){$$(".ex").forEach(fn);}
+function keyOf(ex,qi,ci){return ex.getAttribute("data-ex")+":"+qi+":"+ci;}
+function paint(ex){
+var id=ex.getAttribute("data-ex"),ck=!!S.checked[id],rv=!!S.rev[id],ok=0,total=0;
+$$(".q",ex).forEach(function(q,qi){
+var exm=q.classList.contains("example"),all=true,any=false,cs=ctrls(q);
+cs.forEach(function(c,ci){
+var hid=hidden(c,q),val=getVal(c),g=good(c,val);
+if(!hid){if(val)any=true;if(!g)all=false;}
+if(isPk(c)){c.classList.remove("ok","bad");if(!exm&&!hid&&val&&(rv||ck))c.classList.add(rv?"":(g?"ok":"bad"));}
+else{c.classList.remove("ok","bad","rev");if(!exm&&!hid&&val){if(rv)c.classList.add("rev");else if(ck)c.classList.add(g?"ok":"bad");}}
+});
+q.classList.remove("ok","bad","rev");
+var fb=$(".fb",q),why=q.getAttribute("data-why")||"",rep=q.getAttribute("data-reply"),txt="",cls="";
+if(exm){txt=why;}
+else{
+total++;
+if(rv){q.classList.add("rev");cls="rev";txt="Answer: "+cs.filter(function(c){return !hidden(c,q);}).map(firstAns).join(" / ")+(why?" · "+why:"");}
+else if(all){q.classList.add("ok");ok++;cls="ok";txt="✓ "+why+(rep?"  →  "+rep:"");}
+else if(ck&&any){q.classList.add("bad");cls="bad";txt="✗ "+(why||"Look at the rule above.");}
+}
+if(fb){fb.className="fb"+(cls?" "+cls:"");fb.textContent=txt;}
+});
+var pill=$(".pill",ex),sc=$(".score",ex),started=false;
+$$(".q",ex).forEach(function(q){if(q.classList.contains("example"))return;ctrls(q).forEach(function(c){if(getVal(c))started=true;});});
+if(pill){pill.className="pill";if(ok===total&&total){pill.className="pill d";pill.textContent="Done ✓";}else if(started){pill.className="pill w";pill.textContent="In progress";}else pill.textContent="Not started";}
+if(sc)sc.textContent=(ck||rv||ok)?("Correct: "+ok+" / "+total):"";
+return {ok:ok,total:total,done:total>0&&ok===total};}
+function exState(ex){var id=ex.getAttribute("data-ex"),ok=0,total=0;
+$$(".q",ex).forEach(function(q){if(q.classList.contains("example"))return;total++;
+var all=true;ctrls(q).forEach(function(c){if(hidden(c,q))return;if(!good(c,getVal(c)))all=false;});if(all)ok++;});
+return {ok:ok,total:total,done:total>0&&(ok===total||!!S.rev[id])};}
+function reveal(ex){
+S.rev[ex.getAttribute("data-ex")]=true;
+$$(".q",ex).forEach(function(q){
+if(q.classList.contains("example"))return;
+ctrls(q).forEach(function(c){
+var a=firstAns(c);
+if(isPk(c)){setPk(c,a);if(a)q.setAttribute("data-v",nz(a));}
+else c.value=a;
+});});}
+function resetEx(ex){
+var id=ex.getAttribute("data-ex");delete S.rev[id];delete S.checked[id];
+$$(".q",ex).forEach(function(q,qi){
+if(q.classList.contains("example"))return;
+q.removeAttribute("data-v");
+ctrls(q).forEach(function(c,ci){delete S.v[keyOf(ex,qi,ci)];
+if(isPk(c)){c.removeAttribute("data-v");$$("button",c).forEach(function(b){b.classList.remove("on");});}
+else c.value="";});});}
+function store(){eachEx(function(ex){$$(".q",ex).forEach(function(q,qi){if(q.classList.contains("example"))return;
+ctrls(q).forEach(function(c,ci){var v=getVal(c);if(v)S.v[keyOf(ex,qi,ci)]=v;else delete S.v[keyOf(ex,qi,ci)];});});});save();}
+function restore(){eachEx(function(ex){$$(".q",ex).forEach(function(q,qi){if(q.classList.contains("example"))return;
+ctrls(q).forEach(function(c,ci){var v=S.v[keyOf(ex,qi,ci)];if(v==null)return;
+if(isPk(c)){setPk(c,v);q.setAttribute("data-v",nz(v));}else c.value=v;});});});}
+try{restore();}catch(e){}
+
+var prev={};
+function sync(){
+var done=0,total=0,secDone=0;
+var per={1:[0,0],2:[0,0],3:[0,0],4:[0,0],5:[0,0]};
+eachEx(function(ex){
+var st=exState(ex);total++;if(st.done)done++;
+var s=ex.getAttribute("data-sec");if(per[s]){per[s][1]++;if(st.done)per[s][0]++;}
+var id=ex.getAttribute("data-ex");
+if(st.done&&!prev[id]){prev[id]=true;burst($(".ch",ex));toast("Exercise "+id+" complete! ❄","ok");sfx("win");}
+if(!st.done)prev[id]=false;
+});
+for(var k=1;k<=5;k++){var b=$('[data-bar="'+k+'"]');if(b&&per[k][1])b.style.width=(per[k][0]/per[k][1]*100)+"%";if(per[k][1]&&per[k][0]===per[k][1])secDone++;}
+$("#ringTxt").textContent=secDone+"/5";
+var C=2*Math.PI*15;$("#ringFg").setAttribute("stroke-dashoffset",String(C*(1-secDone/5)));
+$("#ringFg").style.stroke=secDone===5?"#7FD8BB":(secDone>=3?"#F2B544":"#7FC8E8");
+var pct=total?Math.round(done/total*100):0;
+$("#finBar").style.width=pct+"%";
+$("#statEx").textContent=total;
+var qn=0;eachEx(function(ex){qn+=exState(ex).total;});$("#statQ").textContent=qn;
+var fin=$("#finish");
+if(done===total&&total){fin.classList.add("done");$("#finTitle").textContent="🎄 Merry Christmas! All done!";
+$("#finText").textContent="You finished all "+total+" exercises ("+qn+" tasks). Отличная работа!";
+if(!window.__all){window.__all=true;burst(fin);sfx("win");toast("All exercises complete! 🎁","ok");}}
+else{fin.classList.remove("done");$("#finTitle").textContent="🎄 Your winter progress · "+pct+"%";window.__all=false;}
+}
+try{eachEx(function(ex){paint(ex);});sync();Object.keys(prev).forEach(function(k){});}catch(e){}
+try{eachEx(function(ex){prev[ex.getAttribute("data-ex")]=exState(ex).done;});}catch(e){}
+
+document.addEventListener("click",function(e){
+var b=e.target.closest?e.target.closest("button"):null;if(!b)return;
+var pk=b.closest(".pk");
+if(pk&&!b.disabled){
+var q=pk.closest(".q"),v=b.textContent.trim();
+setPk(pk,v);if(q)q.setAttribute("data-v",nz(v));
+var ex=pk.closest(".ex");store();if(ex)paint(ex);sync();sfx("tap");return;}
+var act=b.getAttribute("data-act");
+if(act){
+var ex2=b.closest(".ex");if(!ex2)return;
+if(act==="check"){S.checked[ex2.getAttribute("data-ex")]=true;var r=paint(ex2);store();sync();
+toast(ex2.getAttribute("data-ex")+" · correct "+r.ok+" / "+r.total,r.ok===r.total?"ok":"warn");sfx(r.ok===r.total?"ok":"bad");}
+else if(act==="reveal"){reveal(ex2);S.checked[ex2.getAttribute("data-ex")]=true;paint(ex2);store();sync();toast("Answers shown — try again later ✿","warn");sfx("tick");}
+else if(act==="reset"){resetEx(ex2);paint(ex2);store();sync();sfx("tick");}
+}
+});
+document.addEventListener("input",function(e){
+var t=e.target;if(!t.classList||!t.classList.contains("gp"))return;
+var ex=t.closest(".ex");store();if(ex)paint(ex);sync();});
+document.addEventListener("change",function(e){
+var t=e.target;if(!t.classList||!t.classList.contains("gp"))return;
+var ex=t.closest(".ex");store();if(ex)paint(ex);sync();sfx("tap");});
+document.addEventListener("keydown",function(e){
+if(e.key==="Escape"){closeDr();$("#modal").classList.remove("show");}
+if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("gp")){
+var ex=e.target.closest(".ex");if(ex){S.checked[ex.getAttribute("data-ex")]=true;var r=paint(ex);store();sync();sfx(r.ok===r.total?"ok":"bad");}}
+});
+
+/* ---------- be tables ---------- */
+var PRON=[["I","я"],["he","он"],["she","она"],["it","оно"],["we","мы"],["you","вы"],["they","они"]];
+function bf(p,t){var s=(p==="I"||p==="he"||p==="she"||p==="it");return t==="now"?(p==="I"?"am":(s?"is":"are")):(s?"was":"were");}
+function bn(p,t){var f=bf(p,t);return t==="now"?(p==="I"?"am not":(f==="is"?"isn’t":"aren’t")):(f==="was"?"wasn’t":"weren’t");}
+function beTable(t,host,ansHost){
+var cols=[["a","+ positive"],["b","− negative"],["c","? question"]];
+host.innerHTML=cols.map(function(c){
+var rows=PRON.map(function(p){
+var say,txt;
+if(c[0]==="a"){txt="<b>"+p[0]+"</b> <span>"+bf(p[0],t)+"</span>";say=p[0]+" "+bf(p[0],t)+" happy.";}
+else if(c[0]==="b"){txt="<b>"+p[0]+"</b> <span>"+bn(p[0],t)+"</span>";say=p[0]+" "+bn(p[0],t).replace(/’/g,"'")+" happy.";}
+else{txt="<span>"+bf(p[0],t)+"</span> <b>"+p[0]+" …?</b>";say=bf(p[0],t)+" "+p[0]+" happy?";}
+return '<div class="tr" data-say="'+say.replace(/"/g,"&quot;")+'">'+txt+"</div>";}).join("");
+return '<div class="tc '+c[0]+'"><h5>'+c[1]+"</h5>"+rows+"</div>";}).join("");
+$$(".tr",host).forEach(function(r){r.onclick=function(){speak(r.getAttribute("data-say"));sfx("tick");};});
+var sh=t==="now"?[["Yes, I am.","да"],["Yes, he is.","да"],["Yes, they are.","да"],["No, I’m not.","нет"],["No, he isn’t.","нет"],["No, they aren’t.","нет"]]
+:[["Yes, I was.","да"],["Yes, she was.","да"],["Yes, they were.","да"],["No, I wasn’t.","нет"],["No, it wasn’t.","нет"],["No, they weren’t.","нет"]];
+ansHost.innerHTML=sh.map(function(s){return '<button class="ac" type="button" data-say="'+s[0].replace(/"/g,"&quot;")+'">'+s[0]+' <em style="font-style:normal;color:var(--ink3)">· '+s[1]+"</em></button>";}).join("");
+$$(".ac",ansHost).forEach(function(b){b.onclick=function(){speak(b.getAttribute("data-say"));sfx("tick");};});}
+try{beTable("now",$("#tblNow"),$("#ansNow"));beTable("past",$("#tblPast"),$("#ansPast"));}catch(e){}
+try{
+var d=[["I","I am.","I’m not.","I am not."],["he / she / it","he is.","he isn’t.","he is not."],["we / you / they","they are.","they aren’t.","they are not."]];
+$("#tblShort").innerHTML=[["a","Yes, …"],["b","No, … (short)"],["b","No, … (long)"]].map(function(c,ci){
+return '<div class="tc '+c[0]+'"><h5>'+c[1]+"</h5>"+d.map(function(r){
+var say=(ci===0?"Yes, ":"No, ")+r[ci+1];
+return '<div class="tr" data-say="'+say.replace(/"/g,"&quot;")+'"><b>'+r[0]+"</b><span>"+say+"</span></div>";}).join("")+"</div>";}).join("");
+$$("#tblShort .tr").forEach(function(r){r.onclick=function(){speak(r.getAttribute("data-say"));sfx("tick");};});
+var exs=[["Are you tired?","Yes, I am."],["Are you hungry?","No, I’m not, but I’m thirsty."],["Is your friend English?","Yes, he is."],["Are these your keys?","Yes, they are."],["That’s my seat.","No, it isn’t."]];
+$("#ansShort").innerHTML=exs.map(function(p){var s=(p[0]+" "+p[1]).replace(/"/g,"&quot;");return '<button class="ac" type="button" data-say="'+s+'">'+p[0]+" → <b>"+p[1]+"</b></button>";}).join("");
+$$("#ansShort .ac").forEach(function(b){b.onclick=function(){speak(b.getAttribute("data-say"));sfx("tick");};});
+}catch(e){}
+
+/* ---------- sentence machine ---------- */
+var COMP=[["happy","счастлив"],["tired","уставший"],["late","опоздавший"],["at home","дома"],["in the garden","в саду"],["hungry","голодный"]];
+var M={who:0,what:0,t:"now",y:"p"};
+try{
+var mw=$("#mWho"),mt=$("#mWhat");
+PRON.forEach(function(p,i){var o=document.createElement("option");o.value=i;o.textContent=p[0]+" · "+p[1];mw.appendChild(o);});
+COMP.forEach(function(c,i){var o=document.createElement("option");o.value=i;o.textContent=c[0]+" · "+c[1];mt.appendChild(o);});
+function rm(){
+var p=PRON[M.who][0],ru=PRON[M.who][1],c=COMP[M.what][0],gl=COMP[M.what][1],f=bf(p,M.t);
+$$("#mTense button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===M.t);});
+$$("#mType button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===M.y);});
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
+var out,say,sh;
+if(M.y==="p"){out='<span class="c">'+p+'</span> <span class="m">'+f+'</span> <span class="l">'+c+"</span>.";say=p+" "+f+" "+c+".";
+sh='<div class="y">'+(M.t==="now"?(p==="I"?"I’m":(f==="is"?p+"’s":p+"’re")):p+" "+f)+" …</div>";}
+else if(M.y==="n"){out='<span class="c">'+p+'</span> <span class="m">'+bn(p,M.t)+'</span> <span class="l">'+c+"</span>.";say=p+" "+bn(p,M.t).replace(/’/g,"'")+" "+c+".";
+sh='<div class="n">'+bn(p,M.t)+" = "+(M.t==="now"?(p==="I"?"am not":(f==="is"?"is not":"are not")):(f==="was"?"was not":"were not"))+"</div>";}
+else{out='<span class="m">'+cap(f)+'</span> <span class="c">'+p+'</span> <span class="l">'+c+"</span>?";say=f+" "+p+" "+c+"?";
+sh='<div class="y">Yes, '+p+" "+f+'.</div><div class="n">No, '+p+" "+bn(p,M.t)+".</div>";}
+$("#mOut").innerHTML=out;$("#mOut").setAttribute("data-say",say);
+$("#mGl").textContent=cap(ru)+" "+(M.t==="now"?"сейчас":"был(а)")+" "+gl+".";
+$("#mShort").innerHTML=sh;}
+mw.onchange=function(){M.who=+mw.value;rm();sfx("tick");};
+mt.onchange=function(){M.what=+mt.value;rm();sfx("tick");};
+$$("#mTense button").forEach(function(b){b.onclick=function(){M.t=b.getAttribute("data-v");rm();sfx("tap");};});
+$$("#mType button").forEach(function(b){b.onclick=function(){M.y=b.getAttribute("data-v");rm();sfx("tap");};});
+$("#mRand").onclick=function(){M={who:Math.floor(Math.random()*7),what:Math.floor(Math.random()*COMP.length),t:Math.random()<.5?"now":"past",y:["p","n","q"][Math.floor(Math.random()*3)]};mw.value=M.who;mt.value=M.what;rm();sfx("ok");};
+$("#mSay").onclick=function(){speak($("#mOut").getAttribute("data-say"));};
+rm();
+}catch(e){}
+
+/* ---------- W cards + formula ---------- */
+try{
+var W=[["Where?","где?","Where are you from?","Canada.","ice"],["What?","что? какой?","What colour is your car?","It’s red.","gold"],
+["Who?","кто?","Who’s that man?","My father.","holly"],["How?","как?","How are your parents?","They’re very well.","pine"],
+["Why?","почему?","Why is it so expensive?","Because it’s new.","plum"],["How old / How much?","сколько лет / сколько стоит","How old is Joe?","He’s 24. · How much are these shoes?","ice"]];
+$("#wCards").innerHTML=W.map(function(w){return '<div class="rl '+w[4]+'"><h4>'+w[0]+'</h4><div class="s2">'+w[1]+'</div><ul><li data-say="'+w[2].replace(/"/g,"&quot;")+'" style="cursor:pointer">'+w[2]+'</li><li style="color:var(--ink3)">'+w[3]+"</li></ul></div>";}).join("");
+$$("#wCards li[data-say]").forEach(function(li){li.onclick=function(){speak(li.getAttribute("data-say"));sfx("tick");};});
+var TIPS=["<b>Вопросительное слово</b> — первым: Where (где), What (что/какой), Who (кто), How (как), Why (почему), How old (сколько лет), How much (сколько стоит).",
+"<b>am / is / are</b> сразу после вопросительного слова: <i>Where <b>is</b> your mother?</i>",
+"<b>Кто / что</b> — подлежащее: your mother, you, the shops. Стоит после am/is/are.",
+"<b>Остальная часть</b> и знак вопроса: <i>Where is your mother <b>at home</b>?</i> · <i>Why are you <b>late</b>?</i>"];
+function wt(i){$("#wTip").innerHTML=TIPS[i];$$("#wFm .fp").forEach(function(b){b.classList.toggle("on",+b.getAttribute("data-tip")===i);});}
+$$("#wFm .fp").forEach(function(b){b.onclick=function(){wt(+b.getAttribute("data-tip"));sfx("tap");};});
+wt(0);
+}catch(e){}
+
+/* ---------- generic cartoon driver ---------- */
+var SCENES={};
+function Scene(id,def){
+var chips=$("#"+id+"-chips"),cap=$("#"+id+"-cap");if(!chips||!cap)return;
+var timers=[],playing=false,idx=0,btn=$('[data-play="'+id+'"]');
+function clear(){timers.forEach(clearTimeout);timers=[];}
+function later(fn,ms){timers.push(setTimeout(fn,ms));}
+function set(i,silent){
+idx=i;clear();
+try{def.apply(i,later);}catch(e){}
+cap.innerHTML=def.cap(i);
+$$("button",chips).forEach(function(b,k){b.classList.toggle("on",k===i);b.classList.toggle(def.tone||"g",k===i);});
+if(!silent)sfx("tap");}
+def.labels.forEach(function(l,i){var b=document.createElement("button");b.type="button";b.className="sb";b.textContent=l;
+b.onclick=function(){stop();set(i);};chips.appendChild(b);});
+function stop(){playing=false;clear();if(btn)btn.textContent=def.playLabel||"▶ Play";}
+if(btn)btn.onclick=function(){
+if(playing){stop();return;}
+playing=true;btn.textContent="■ Stop";set(0);
+var step=def.step||2400;
+for(var i=1;i<def.labels.length;i++){(function(k){later(function(){if(playing)set(k);},k*step);})(i);}
+later(function(){stop();},def.labels.length*step);};
+var sayBtn=$('[data-say="'+id+'"]');
+if(sayBtn)sayBtn.onclick=function(){speak(def.say(idx));};
+SCENES[id]={set:set,stop:stop};
+set(def.start||0,true);}
+
+/* scene 1 */
+try{
+var C1=[
+{day:0,moon:1,sun:0,fl:1,win:"#F2B544",kidsG:1,kidsH:0,big:1,small:0,
+ lines:[["It","is","cold today.","Сегодня холодно."],["The children","are","in the garden.","Дети в саду."],["The snowman","is","big.","Снеговик большой."]],h:"сейчас → am / is / are"},
+{day:1,moon:0,sun:1,fl:0,win:"#7FC8E8",kidsG:0,kidsH:1,big:0,small:1,
+ lines:[["It","was","warm yesterday.","Вчера было тепло."],["The children","were","at home.","Дети были дома."],["The snowman","was","small.","Снеговик был маленький."]],h:"вчера → was / were"}];
+Scene("c1",{labels:["❄️ Now (today)","🕰 Yesterday"],tone:"",start:0,step:2800,
+apply:function(i){var s=C1[i];
+$("#s1day").setAttribute("opacity",s.day);$("#s1moon").setAttribute("opacity",s.moon);$("#s1sun").setAttribute("opacity",s.sun);
+$("#s1flakes").setAttribute("opacity",s.fl);$("#s1win").setAttribute("fill",s.win);
+$("#s1kidsG").setAttribute("opacity",s.kidsG);$("#s1kidsH").setAttribute("opacity",s.kidsH);
+$("#s1smBig").setAttribute("opacity",s.big);$("#s1smSmall").setAttribute("opacity",s.small);},
+cap:function(i){return C1[i].lines.map(function(l){return '<div class="l">'+l[0]+" <b>"+l[1]+"</b> "+l[2]+'</div><div class="g">'+l[3]+"</div>";}).join("")+'<span class="h">'+C1[i].h+"</span>";},
+say:function(i){return C1[i].lines.map(function(l){return l[0]+" "+l[1]+" "+l[2];}).join(" ");}});
+}catch(e){}
+
+/* scene 2 */
+try{
+var C2=[
+{w:"Where",q:"Where is the present?",a:"It’s under the tree.",g:"где? → место",x:148,y:186},
+{w:"What colour",q:"What colour is the scarf?",a:"It’s red.",g:"какого цвета?",x:280,y:160},
+{w:"Who",q:"Who is that man?",a:"He’s Santa.",g:"кто? → человек",x:405,y:150},
+{w:"How old",q:"How old is the elf?",a:"He’s twelve.",g:"сколько лет?",x:499,y:160},
+{w:"How much",q:"How much are the skates?",a:"They’re fifty pounds.",g:"сколько стоит?",x:557,y:182},
+{w:"Why",q:"Why is the elf happy?",a:"Because it’s Christmas!",g:"почему?",x:499,y:130}];
+Scene("c2",{labels:C2.map(function(d){return d.w+"?";}),tone:"g",start:0,step:2400,playLabel:"▶ Take the tour",
+apply:function(i){var d=C2[i];$("#s2ring").style.transform="translate("+d.x+"px,"+d.y+"px)";},
+cap:function(i){var d=C2[i];return '<div class="l"><i>'+d.q+'</i></div><div class="l" style="font-size:.85em;margin-top:4px">→ '+d.a+'</div><div class="g">'+d.g+"</div>";},
+say:function(i){return C2[i].q+" "+C2[i].a;}});
+}catch(e){}
+
+/* scene 3 */
+try{
+var C3=[{w:"presents",c:1,i:"🎁",g:"подарки — можно посчитать"},{w:"letters",c:1,i:"✉️",g:"письма — можно посчитать"},
+{w:"sweets",c:1,i:"🍬",g:"конфеты — можно посчитать"},{w:"snow",c:0,i:"❄️",g:"снег — нельзя посчитать",f:"#EAF6FC"},
+{w:"milk",c:0,i:"🥛",g:"молоко — нельзя посчитать",f:"#FFFDF7"},{w:"cocoa",c:0,i:"☕",g:"какао — нельзя посчитать",f:"#C08A5A"}];
+var lot3=false;
+function apply3(i){
+var d=C3[i],q=lot3?"a lot of":(d.c?"many":"much");
+$("#s3count").setAttribute("opacity",d.c?1:0);
+$("#s3more").setAttribute("opacity",d.c&&lot3?1:0);
+var f=$("#s3fill"),h=d.c?0:(lot3?116:70);
+f.setAttribute("fill",d.f||"#EAF6FC");f.setAttribute("y",String(232-h));f.setAttribute("height",String(h));
+$("#s3lbl").textContent=q+" "+d.w;
+$("#c3lot").classList.toggle("on",lot3);$("#c3lot").classList.toggle("g",lot3);
+$("#c3-cap").innerHTML='<div class="l"><b>'+q+"</b> "+d.w+'</div><div class="l" style="font-size:.8em;margin-top:5px">'+
+(d.c?("How <b>many</b> "+d.w+" are there?"):("How <b>much</b> "+d.w+" is there?"))+'</div><div class="g">'+d.g+'</div><span class="h">'+(d.c?"штучки → many":"сыпучее / жидкое → much")+"</span>";}
+Scene("c3",{labels:C3.map(function(d){return d.i+" "+d.w;}),tone:"g",start:0,step:2200,
+apply:function(i){apply3(i);},
+cap:function(i){apply3(i);return $("#c3-cap").innerHTML;},
+say:function(i){var d=C3[i];return (lot3?"a lot of":(d.c?"many":"much"))+" "+d.w;}});
+$("#c3lot").onclick=function(){lot3=!lot3;if(SCENES.c3)SCENES.c3.stop();apply3(current3());sfx("pop");};
+function current3(){var on=$$("#c3-chips button").findIndex?null:null;var bs=$$("#c3-chips button"),k=0;bs.forEach(function(b,j){if(b.classList.contains("on"))k=j;});return k;}
+var MM={q:["Do you drink <b>much</b> coffee?","вопрос → much ✔",""],n:["I don’t drink <b>much</b> coffee.","отрицание → much ✔",""],
+p:["I drink <b>a lot of</b> coffee.","утверждение → a lot of ✔","I drink much coffee."]};
+function mm(v){var d=MM[v];$("#mmCap").innerHTML='<div class="l">'+d[0]+'</div><div class="g">'+d[1]+"</div>"+(d[2]?'<div class="l" style="font-size:.75em;margin-top:5px;color:#F58C9E;text-decoration:line-through">✗ '+d[2]+"</div>":"");
+$$("#mmType .sb").forEach(function(b){var on=b.getAttribute("data-v")===v;b.classList.toggle("on",on);b.classList.toggle("r",on);});}
+$$("#mmType .sb").forEach(function(b){b.onclick=function(){mm(b.getAttribute("data-v"));sfx("tap");};});
+mm("q");
+}catch(e){}
+
+/* scene 4 */
+try{
+var C4={
+p:{op:1,cr:0,q:0,elf:0,l:["There <b>is some</b> milk in the fridge.","There <b>are some</b> cookies."],g:"утверждение → some",h:"+ → some",s:"There is some milk in the fridge. There are some cookies."},
+n:{op:.15,cr:1,q:0,elf:0,l:["There <b>isn’t any</b> milk in the fridge.","There <b>aren’t any</b> cookies."],g:"отрицание → any",h:"− → any",s:"There isn't any milk in the fridge."},
+q:{op:.35,cr:0,q:1,elf:0,l:["<i>Is there</i> <b>any</b> milk in the fridge?","<i>Are there</i> <b>any</b> cookies?"],g:"вопрос → any",h:"? → any",s:"Is there any milk in the fridge?"},
+o:{op:1,cr:0,q:0,elf:1,l:["Would you like <b>some</b> milk?","Yes, please! 🎁"],g:"предлагаем → some",h:"offer → some!",s:"Would you like some milk?"},
+r:{op:1,cr:0,q:0,elf:1,l:["Can I have <b>some</b> milk, please?","Of course! 🙋"],g:"просим → some",h:"request → some!",s:"Can I have some milk, please?"}};
+var K4=["p","n","q","o","r"];
+Scene("c4",{labels:["+ positive","− negative","? question","🎁 offer","🙋 request"],tone:"p",start:0,step:2400,
+apply:function(i){var d=C4[K4[i]];
+$("#s4milk").setAttribute("opacity",d.op);$("#s4cookies").setAttribute("opacity",d.op);
+$("#s4cross").setAttribute("opacity",d.cr);$("#s4q").setAttribute("opacity",d.q);
+var e=$("#s4elf");e.setAttribute("opacity",d.elf);e.style.transform=d.elf?"translateX(0)":"translateX(36px)";
+$("#s4glow").setAttribute("opacity",d.op>.5?".16":".05");},
+cap:function(i){var d=C4[K4[i]];return '<div class="l">'+d.l[0]+'</div><div class="l" style="font-size:.82em;margin-top:4px">'+d.l[1]+'</div><div class="g">'+d.g+'</div><span class="h">'+d.h+"</span>";},
+say:function(i){return C4[K4[i]].s;}});
+}catch(e){}
+
+/* scene 5 */
+try{
+var C5=[{w:"apple",a:"an",p:"/ˈæpl/ — a",n:"первый звук гласный"},{w:"present",a:"a",p:"/ˈpreznt/ — p",n:"согласный звук"},
+{w:"hour",a:"an",p:"/aʊə/ — h не читается!",n:"буква h есть, звука нет"},{w:"university",a:"a",p:"/juːnɪ…/ — звук «й»",n:"«ю» — согласный звук"},
+{w:"orange",a:"an",p:"/ˈɒrɪndʒ/ — o",n:"гласный звук"},{w:"elf",a:"an",p:"/elf/ — e",n:"гласный звук"},
+{w:"ice rink",a:"an",p:"/aɪs/ — i",n:"гласный звук"},{w:"European city",a:"a",p:"/jʊərə…/ — звук «й»",n:"«ю» — согласный звук"},
+{w:"umbrella",a:"an",p:"/ʌmˈbrelə/ — u",n:"гласный звук"},{w:"snowman",a:"a",p:"/snəʊ/ — s",n:"согласный звук"},
+{w:"tree",a:"a",p:"/triː/ — t",n:"согласный звук"},{w:"honest man",a:"an",p:"/ˈɒnɪst/ — h не читается",n:"h немая → гласный звук"}];
+Scene("c5",{labels:C5.map(function(d){return d.w;}),tone:"g",start:0,step:2600,playLabel:"▶ Play all",
+apply:function(i,later){var d=C5[i],tok=$("#s5token"),st=$("#s5stamp"),res=$("#s5result");
+$("#s5word").textContent=d.w;$("#s5stampTxt").textContent=d.a;
+tok.style.transform="translate(96px,168px)";st.style.transform="translateY(0)";res.setAttribute("opacity","0");
+$("#s5lamp").setAttribute("fill","#4A3B72");
+later(function(){tok.style.transform="translate(306px,168px)";$("#s5lamp").setAttribute("fill",d.a==="an"?"#F2B544":"#7FC8E8");},380);
+later(function(){st.style.transform="translateY(96px)";sfx("pop");},1050);
+later(function(){st.style.transform="translateY(0)";$("#s5word").textContent=d.a+" "+d.w;res.textContent=d.a+" "+d.w;res.setAttribute("opacity","1");sfx("ok");},1450);
+later(function(){tok.style.transform="translate(540px,168px)";},1900);},
+cap:function(i){var d=C5[i];return '<div class="l"><b>'+d.a+"</b> "+d.w+'</div><div class="g">'+d.p+" · "+d.n+'</div><span class="h">'+(d.a==="an"?"гласный звук → an":"согласный звук → a")+"</span>";},
+say:function(i){return C5[i].a+" "+C5[i].w;}});
+}catch(e){}
+
+/* ---------- cheat drawer ---------- */
+var CS=[
+{n:"1",c:"#7FC8E8",t:"am / is / are · was / were",r:[["I","am → was"],["he / she / it","is → was"],["we / you / they","are → were"],["negative now","isn’t / aren’t / I’m not"],["negative past","wasn’t / weren’t"],["question","Is he …? / Were you …?"],["short answer","Yes, he is. / No, he wasn’t."]]},
+{n:"2",c:"#F2B544",t:"W-questions",r:[["Where?","где"],["What?","что / какой"],["Who?","кто"],["How?","как"],["Why?","почему"],["How old?","сколько лет"],["How much?","сколько стоит"],["order","W + is/are + who?"],["what’s / who’s","= what is / who is"]]},
+{n:"3",c:"#E0526B",t:"much / many / a lot of",r:[["much","неисчисляемое: snow, money"],["many","исчисляемое: books, people"],["a lot of","для всех"],["much","обычно ? и −"],["positive","+ → a lot of"],["There is","a lot of water"],["There are","a lot of people"],["short answer","Yes, a lot."]]},
+{n:"4",c:"#3FA98A",t:"some / any",r:[["some","+ утверждение"],["any","− отрицание"],["any","? вопрос"],["some","🎁 Would you like …?"],["some","🙋 Can I have …?"],["example","There’s some milk."],["example","There isn’t any milk."]]},
+{n:"5",c:"#B08CE8",t:"a / an",r:[["a …","один предмет: a bank"],["an","перед гласным звуком"],["an hour","h не читается"],["an honest man","h немая"],["a university","звук «й»"],["a European city","звук «й»"],["a / an","= one"]]}];
+function renderCS(q){var box=$("#csBody"),html="",any=false;
+CS.forEach(function(g){var rows=g.r.filter(function(r){return !q||(r[0]+" "+r[1]+" "+g.t).toLowerCase().indexOf(q)>=0;});
+if(!rows.length)return;any=true;
+html+='<div class="cs"><h4><b style="background:'+g.c+'">'+g.n+"</b>"+g.t+"</h4>"+rows.map(function(r){return '<div class="ln"><b>'+r[0]+"</b><span>"+r[1]+"</span></div>";}).join("")+"</div>";});
+box.innerHTML=any?html:'<p style="font-family:var(--hand);font-size:19px;color:var(--ink3)">Nothing found… try “was”, “many”, “hour” ❄</p>';}
+function openDr(){$("#drawer").classList.add("show");$("#scrim").classList.add("show");renderCS("");sfx("tap");}
+function closeDr(){$("#drawer").classList.remove("show");$("#scrim").classList.remove("show");}
+try{$("#cheatBtn").onclick=openDr;$("#heroCheat").onclick=openDr;$("#drX").onclick=function(){closeDr();sfx("tick");};
+$("#scrim").onclick=closeDr;$("#csSearch").addEventListener("input",function(e){renderCS(e.target.value.trim().toLowerCase());});renderCS("");}catch(e){}
+
+/* ---------- export / print / reset ---------- */
+try{
+$("#expBtn").onclick=function(){
+var L=["WINTER GRAMMAR A1 — my answers",new Date().toString(),""];
+eachEx(function(ex){
+L.push("── "+ex.getAttribute("data-ex")+" · "+$(".ct",ex).textContent.trim());
+$$(".q",ex).forEach(function(q,qi){
+if(q.classList.contains("example"))return;
+var cs=ctrls(q).filter(function(c){return !hidden(c,q);});
+var mine=cs.map(function(c){return getVal(c)||"—";}).join(" / ");
+var right=cs.map(firstAns).join(" / ");
+var all=true;cs.forEach(function(c){if(!good(c,getVal(c)))all=false;});
+L.push("  "+(qi+1)+". "+mine+(all?"  [OK]":"  [answer: "+right+"]"));});
+L.push("");});
+L.push("Completed: "+$$(".ex").filter(function(ex){return exState(ex).done;}).length+" / "+$$(".ex").length);
+var blob=new Blob([L.join("\n")],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");
+a.href=URL.createObjectURL(blob);a.download="winter-grammar-answers.txt";document.body.appendChild(a);a.click();
+setTimeout(function(){URL.revokeObjectURL(a.href);if(a.parentNode)a.parentNode.removeChild(a);},400);
+toast("Answers downloaded ⬇","ok");sfx("ok");};
+$("#printBtn").onclick=function(){window.print();};
+$("#resetBtn").onclick=function(){$("#modal").classList.add("show");sfx("tick");};
+$("#mNo").onclick=function(){$("#modal").classList.remove("show");};
+$("#mYes").onclick=function(){try{localStorage.removeItem(KEY);}catch(e){}location.reload();};
+$("#modal").addEventListener("click",function(e){if(e.target===$("#modal"))$("#modal").classList.remove("show");});
+}catch(e){}
+
+/* ---------- toggles ---------- */
+function applyTg(){
+var sb=$("#sndBtn");sb.classList.toggle("off",!S.sound);sb.title=S.sound?"Sound on":"Sound off";
+var nb=$("#snowBtn");nb.classList.toggle("off",!S.snow);nb.title=S.snow?"Snow on":"Snow off";
+if(!S.sound&&canSpeak){try{window.speechSynthesis.cancel();}catch(e){}}}
+try{
+$("#sndBtn").onclick=function(){S.sound=!S.sound;applyTg();save();if(S.sound)sfx("ok");toast(S.sound?"🔔 Sound on":"🔕 Sound off");};
+$("#snowBtn").onclick=function(){S.snow=!S.snow;applyTg();save();if(window.__snow){if(S.snow)window.__snow.on();else window.__snow.off();}sfx("tick");toast(S.snow?"❄ Snow on":"Snow off");};
+applyTg();if(!S.snow&&window.__snow)window.__snow.off();
+}catch(e){}
+
+/* ---------- nav ---------- */
+function navH(){document.documentElement.style.setProperty("--nav",$("#nav").offsetHeight+"px");}
+try{navH();window.addEventListener("resize",navH);
+if(window.ResizeObserver)new ResizeObserver(navH).observe($("#nav"));
+if(window.IntersectionObserver){
+var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+var id=e.target.id;$$(".links a").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-s")===id);});});},
+{rootMargin:"-45% 0px -50% 0px",threshold:0});
+["top","s1","s2","s3","s4","s5"].forEach(function(id){var n=document.getElementById(id);if(n)spy.observe(n);});}
+}catch(e){}
+if(!canSpeak)$$(".say").forEach(function(b){b.style.display="none";});
+if(canSpeak){try{window.speechSynthesis.getVoices();}catch(e){}}
+})();
+</script>
+</body>
+</html>
